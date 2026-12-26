@@ -1,0 +1,10 @@
+New rig true
+LOD true handles 4 llvmpipe (LLVM 19.1.7, 256 bits)
+day0.png { frame: 1, calls: 118, triangles: 133088, points: 860, lines: 48 } false
+night0.png { frame: 2, calls: 119, triangles: 133088, points: 864, lines: 48 } true
+day1.png { frame: 3, calls: 113, triangles: 128972, points: 860, lines: 48 } false
+night1.png { frame: 4, calls: 114, triangles: 128972, points: 864, lines: 48 } true
+day2.png { frame: 5, calls: 153, triangles: 134156, points: 860, lines: 48 } false
+night2.png { frame: 6, calls: 154, triangles: 134156, points: 864, lines: 48 } true
+day3.png { frame: 7, calls: 114, triangles: 124566, points: 860, lines: 48 } false
+night3.png { frame: 8, calls: 115, triangles: 124566, points: 864, lines: 48 } true

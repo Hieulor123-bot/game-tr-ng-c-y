@@ -1,0 +1,27 @@
+PASS health and static client
+PASS same-origin CORS allowed and foreign origin blocked
+PASS dev auth issues usable JWT
+PASS sensitive endpoints require JWT
+PASS asset manifest matches unified crop registry
+PASS gear API ignores forged body userId
+PASS every canonical crop can be planted, ripened, and harvested
+PASS old crop aliases migrate to canonical IDs
+PASS shop purchase is server authoritative and purchased seed is plantable
+PASS shop and exchange reject fractional repeat counts
+PASS weighted fruit, Heavy Water, and single-fruit harvest are linked
+PASS partial and all-fruit harvest use the same XP-per-fruit rule
+PASS fake ad claim fails; provider-verified event can be claimed once
+PASS OTP verification creates a user and returns JWT
+PASS Telegram initData validation rejects stale/tampered data
+PASS Telegram Stars payment is idempotent even with a second charge ID
+PASS withdraw policy is identical for web/bot service and reject refunds the full cost once
+PASS withdraw approval is idempotent and admin API is protected
+PASS exchange response updates compatibility fields and task progress is server-side
+PASS VIP purchase is authenticated and updates Gem/energy state
+PASS duplicate action replays the first response without a second economy mutation
+PASS 25 simultaneous identical buys can mutate the economy only once
+PASS full bag blocks seed purchase without consuming coins or rotation stock
+PASS single-fruit endpoint cannot exceed the 40-slot bag
+PASS reusing an action id with a different payload is rejected
+PASS sell price is recalculated server-side and duplicate fruit ids are removed
+PASS corrupt DB recovers from backup

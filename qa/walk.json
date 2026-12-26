@@ -1,0 +1,306 @@
+[
+  {
+    "step": "start",
+    "time": 1797148275305,
+    "plot": {
+      "id": "plot_29",
+      "status": "empty",
+      "seedType": null,
+      "plantedAt": 0,
+      "wateredAt": 0,
+      "growMs": 0,
+      "harvestCount": 0,
+      "maxHarvests": 0,
+      "mutation": null,
+      "gearEffects": null,
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 3
+  },
+  {
+    "step": "seed",
+    "time": 1797148275329,
+    "plot": {
+      "id": "plot_29",
+      "status": "growing",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 0,
+      "growMs": 60000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "water",
+    "time": 1797148275344,
+    "plot": {
+      "id": "plot_29",
+      "status": "growing",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 1797148275339,
+      "growMs": 54000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "growth0",
+    "time": 1797148289364,
+    "plot": {
+      "id": "plot_29",
+      "status": "growing",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 1797148275339,
+      "growMs": 54000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "growth1",
+    "time": 1797148303391,
+    "plot": {
+      "id": "plot_29",
+      "status": "growing",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 1797148275339,
+      "growMs": 54000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "growth2",
+    "time": 1797148317410,
+    "plot": {
+      "id": "plot_29",
+      "status": "growing",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 1797148275339,
+      "growMs": 54000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "growth3",
+    "time": 1797148331433,
+    "plot": {
+      "id": "plot_29",
+      "status": "fruit_ready",
+      "seedType": "carrot",
+      "plantedAt": 1797148275320,
+      "wateredAt": 1797148275339,
+      "growMs": 54000,
+      "harvestCount": 0,
+      "maxHarvests": 1,
+      "mutation": {
+        "id": "windy",
+        "name": "Windy",
+        "icon": "🌪️",
+        "weightBonusRatio": 0.08,
+        "weightMultiplier": 1.08,
+        "multiplier": 1.08
+      },
+      "gearEffects": {
+        "growthSprinklerLevel": 0,
+        "growTimeReduction": 0
+      },
+      "fruits": [
+        {
+          "id": "fr_carrot_0_1797148331434_14ff7f2b651049f4",
+          "seedType": "carrot",
+          "weightKg": 0.22,
+          "valueCoins": 17,
+          "baseCoinsPerKg": 80,
+          "plotMutationWeightMultiplier": 1.08,
+          "qualityBand": "normal",
+          "hitAbsoluteMax": false,
+          "mutation": "none",
+          "mutationLabel": "None",
+          "mutationIcon": "",
+          "harvestNumber": 1,
+          "gearEffects": {
+            "luckyPickerLevel": 0,
+            "atomicLensLevel": 0,
+            "atomicLensTriggered": false,
+            "atomicLensChance": 0
+          },
+          "waterBoostsApplied": 0,
+          "status": "ready",
+          "spawnedAt": 1797148331434
+        }
+      ],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 1797148331433
+    },
+    "coins": 300,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "harvest",
+    "time": 1797148331455,
+    "plot": {
+      "id": "plot_29",
+      "status": "empty",
+      "seedType": null,
+      "plantedAt": 0,
+      "wateredAt": 0,
+      "growMs": 0,
+      "harvestCount": 0,
+      "maxHarvests": 0,
+      "mutation": null,
+      "gearEffects": null,
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 300,
+    "produce": 1,
+    "seeds": 2
+  },
+  {
+    "step": "sold",
+    "time": 1797148331467,
+    "plot": {
+      "id": "plot_29",
+      "status": "empty",
+      "seedType": null,
+      "plantedAt": 0,
+      "wateredAt": 0,
+      "growMs": 0,
+      "harvestCount": 0,
+      "maxHarvests": 0,
+      "mutation": null,
+      "gearEffects": null,
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 317,
+    "produce": 0,
+    "seeds": 2
+  },
+  {
+    "step": "upgrade",
+    "time": 1797148331477,
+    "plot": {
+      "id": "plot_29",
+      "status": "empty",
+      "seedType": null,
+      "plantedAt": 0,
+      "wateredAt": 0,
+      "growMs": 0,
+      "harvestCount": 0,
+      "maxHarvests": 0,
+      "mutation": null,
+      "gearEffects": null,
+      "fruits": [],
+      "lastHarvestedAt": 0,
+      "fruitSpawnedAt": 0
+    },
+    "coins": 217,
+    "produce": 0,
+    "seeds": 2
+  }
+]

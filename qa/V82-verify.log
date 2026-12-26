@@ -1,0 +1,129 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bloom-garden@8.2.0-alpha.1 verify
+> npm run check && npm test && npm run soak && node tests/probe.mjs && node tests/scene.mjs ./lod.mjs && node tests/assets.mjs && node tests/scene.mjs ./vegetation.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bloom-garden@8.2.0-alpha.1 check
+> node scripts/check.js
+
+OK syntax: 151 file JavaScript.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bloom-garden@8.2.0-alpha.1 test
+> node tests/integration.js && node tests/v7.js && node tests/client.mjs
+
+PASS health and static client
+PASS same-origin CORS allowed and foreign origin blocked
+PASS dev auth issues usable JWT
+PASS sensitive endpoints require JWT
+PASS asset manifest matches unified crop registry
+PASS gear API ignores forged body userId
+PASS every canonical crop can be planted, ripened, and harvested
+PASS old crop aliases migrate to canonical IDs
+PASS shop purchase is server authoritative and purchased seed is plantable
+PASS shop and exchange reject fractional repeat counts
+PASS weighted fruit, Heavy Water, and single-fruit harvest are linked
+PASS partial and all-fruit harvest use the same XP-per-fruit rule
+PASS fake ad claim fails; provider-verified event can be claimed once
+PASS OTP verification creates a user and returns JWT
+PASS Telegram initData validation rejects stale/tampered data
+PASS Telegram Stars payment is idempotent even with a second charge ID
+PASS withdraw policy is identical for web/bot service and reject refunds the full cost once
+PASS withdraw approval is idempotent and admin API is protected
+PASS exchange response updates compatibility fields and task progress is server-side
+PASS VIP purchase is authenticated and updates Gem/energy state
+PASS duplicate action replays the first response without a second economy mutation
+PASS 25 simultaneous identical buys can mutate the economy only once
+PASS full bag blocks seed purchase without consuming coins or rotation stock
+PASS single-fruit endpoint cannot exceed the 40-slot bag
+PASS reusing an action id with a different payload is rejected
+PASS sell price is recalculated server-side and duplicate fruit ids are removed
+PASS corrupt DB recovers from backup
+PASS local entry, auth, admin separation, blocked checkout
+PASS concurrent coop, locked skin, clock authority
+PASS soil, plant, water, harvest, eggs, kitchen, price validation, delivery
+PASS persistent trim and aggregated journal analytics
+PASS 64 ready plots, 38 harvested, 26 retained, elapsed ms 6
+PASS empty, malformed shape, missing DB recovery and snapshot
+PASS fail closed when both copies invalid
+PASS imports, real API login, HUD balance, VI/EN, sow and inventory templates
+PASS cancellation, unavailable endpoint and state after reconnect
+PASS resolution arithmetic for five viewports, no WebGL context
+PASS greenhouse upgrade and automatic watering
+PASS offline receipt fixture, wrong price rejection, single reversal, duplicate refund
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bloom-garden@8.2.0-alpha.1 soak
+> node --expose-gc tests/scene.mjs ./soak.mjs
+
+{
+  "loadMs": 174.89992499999997,
+  "instances": 5649,
+  "visibleMeshEstimate": 308,
+  "cpuMeanMs": 0.262074592500002,
+  "cpuP95Ms": 0.46700700000008055,
+  "rss": 87769088,
+  "heap": 15413648,
+  "frames": 1200
+}
+PASS 32000 scene updates, 3200 planted/cleared, no retained crop registrations. Heap samples [
+  14115312, 14250880,
+  14396592, 14511232,
+  14347240, 14348688,
+  14359944, 14402840
+]
+PASS query lifecycle, deferred poll, disjoint and unsupported (mock GL)
+PASS frame percentiles, resize, panel, hidden and resume (synthetic timing)
+PASS 4 debug text writes for 120 simulated frames
+{
+  "loadMs": 176.815553,
+  "instances": 5649,
+  "visibleMeshEstimate": 308,
+  "cpuMeanMs": 0.26163308749999864,
+  "cpuP95Ms": 0.44960100000002967,
+  "rss": 85819392,
+  "heap": 21386288,
+  "frames": 1200
+}
+low {
+  before: { meshes: 308, triangles: 185250, far: 0 },
+  after: { meshes: 135, triangles: 28726, far: 60 }
+}
+auto {
+  before: { meshes: 308, triangles: 185250, far: 0 },
+  after: { meshes: 135, triangles: 28726, far: 60 }
+}
+medium {
+  before: { meshes: 308, triangles: 185250, far: 0 },
+  after: { meshes: 135, triangles: 28714, far: 54 }
+}
+high {
+  before: { meshes: 308, triangles: 185250, far: 0 },
+  after: { meshes: 163, triangles: 51342, far: 38 }
+}
+ultra {
+  before: { meshes: 308, triangles: 185250, far: 0 },
+  after: { meshes: 191, triangles: 73974, far: 24 }
+}
+PASS same-size replacement, hidden subtree, zoom and restore
+PASS distance, UV, switch, approach, clear
+PASS GLB concurrent requests, leases and eviction
+PASS pool, preload, missing model, glTF and raw RGBA KTX2 via HTTP
+PASS late asset disposed after timeout
+PASS rig, item anchor and original avatar fallback
+PASS missing image fallback, near/far, lantern and cleanup
+PASS total asset outage creates no invisible blockers
+{
+  "loadMs": 169.457828,
+  "instances": 5649,
+  "visibleMeshEstimate": 308,
+  "cpuMeanMs": 0.2911896866666684,
+  "cpuP95Ms": 0.4572820000000206,
+  "rss": 89292800,
+  "heap": 19753984,
+  "frames": 1200
+}
+Single crop instances and tint capacity 16 16
+PASS 32 crop templates, gust and static buffers, LOD hysteresis, frustum/distance, cooldown, wither, feedback, immutable states, disposal

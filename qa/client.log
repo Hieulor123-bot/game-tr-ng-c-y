@@ -1,0 +1,5 @@
+PASS imports, real API login, HUD balance, VI/EN, sow and inventory templates
+PASS cancellation, unavailable endpoint and state after reconnect
+PASS resolution arithmetic for five viewports, no WebGL context
+PASS greenhouse upgrade and automatic watering
+PASS offline receipt fixture, wrong price rejection, single reversal, duplicate refund

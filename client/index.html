@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta name="bloom-build" content="V8.3 alpha 1" />
+  <!-- Regression lineage retained for offline compatibility checkers:
+       V18.3 FARM · V18.4 64 PLOTS · V18.9 ECONOMY · V19.1.2 STABLE · V19.1.3 MOBILE ·
+       V19.1.4 VISUAL FIX · V19.1.4.2 PERFORMANCE FIX · V19.1.4.3 MOBILE FIX ·
+       V19.1.4.4 FARM HOME · V19.1.4.5 CAMERA DEPTH FIX · V19.1.4.6 CONTEXT CONTROLS ·
+       V19.1.4.8 PREMIUM FARM UI · V19.1.4.9 OTP COPY + FRUIT COMMAND ·
+       V19.1.4.10 BANK + WALLET FIX · V19.1.5.0 LIVING WORLD ·
+       V19.1.5.3 CROP SCALE + GRAPE TRELLIS · V19.1.6.1 FIREFLY TWINKLE POLISH.
+       Cache lineage: ?v=19142 ?v=19143 ?v=19144 ?v=19145 ?v=19146 ?v=19148 ?v=191410 ?v=19153 ?v=19161
+  -->
+  <meta charset="UTF-8" />
+  <title>Bloom Garden 3D</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3225" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/manifest.webmanifest?v=8301" />
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three.module.min.js?v=160"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles/base.css?v=8301" />
+  <link rel="stylesheet" href="styles/hud.css?v=8301" />
+  <link rel="stylesheet" href="styles/panels.css?v=8301" />
+  <link rel="stylesheet" href="styles/controls.css?v=8301" />
+  <link rel="stylesheet" href="styles/animations.css?v=8301" />
+  <link rel="stylesheet" href="styles/auth.css?v=8301" />
+  <link rel="stylesheet" href="styles/premium-ui.css?v=8301" />
+  <link rel="stylesheet" href="styles/journal.css" />
+  <link rel="stylesheet" href="styles/veranda.css?v=8301" />
+</head>
+<body>
+  <main id="game3d" aria-label="Bloom Garden 3D">
+    <canvas id="gameCanvas"></canvas>
+    <div id="cameraTouchZone" class="cameraTouchZone" aria-label="Vùng xoay camera"></div>
+
+    <section id="loadingScreen" aria-live="polite">
+      <div class="loadingCard">
+        <small class="loadingVersion">V8.3 alpha 1  •  VƯỜN MÂY</small>
+        <div class="loadingLogo" data-ui-icon="seed"></div>
+        <p class="loadingEyebrow">Vườn Mây</p>
+        <h1>Bloom Garden</h1>
+        <p id="loadingText">Đang tải nông trại...</p>
+        <div class="loadingBar" aria-hidden="true"><div id="loadingFill"></div></div>
+      </div>
+    </section>
+
+    <nav class="settingsHud" aria-label="Cài đặt">
+      <button type="button" data-action="openSettings" aria-label="Mở cài đặt" title="Cài đặt">
+        <span data-ui-icon="settings"></span>
+      </button>
+    </nav>
+
+    <nav class="utilityHud" aria-label="Tiện ích">
+      <button type="button" data-action="openOrchard" title="Sổ nông trại · Farm journal" aria-label="Sổ nông trại"><span data-ui-icon="journal"></span><small>Sổ vườn</small></button>
+      <button type="button" data-action="openBag" aria-label="Mở balo" title="Balo">
+        <span data-ui-icon="bag"></span><small>Balo</small>
+      </button>
+      <button type="button" data-action="openTasks" aria-label="Mở nhiệm vụ" title="Nhiệm vụ">
+        <span data-ui-icon="tasks"></span><small>Nhiệm vụ</small>
+      </button>
+      <button type="button" data-action="openHistory" aria-label="Mở lịch sử" title="Lịch sử">
+        <span data-ui-icon="history"></span><small>Lịch sử</small>
+      </button>
+    </nav>
+
+    <nav class="topHud" aria-label="Khu vực nhanh">
+      <button type="button" data-action="openGear" aria-label="Mở trang bị" title="Dụng cụ">
+        <span data-ui-icon="gear"></span><span class="navLabel">Dụng cụ</span>
+      </button>
+      <button type="button" data-action="focusGarden" aria-label="Đi tới Garden" title="Vườn nhà">
+        <span data-ui-icon="garden"></span><span class="navLabel">Vườn nhà</span>
+      </button>
+      <button type="button" data-action="openSeeds" aria-label="Mở hạt giống" title="Hạt giống">
+        <span data-ui-icon="seed"></span><span class="navLabel">Hạt giống</span>
+      </button>
+    </nav>
+
+    <!-- Sell is a walk-up house in the 3D world; no teleport button is exposed. -->
+    <nav class="leftMenu" aria-label="Menu phụ">
+      <button type="button" data-action="openDecor" aria-label="Trang trí"><span data-ui-icon="decor"></span><small>Trang trí</small></button>
+      <button type="button" data-action="openWallet" aria-label="Ví">
+        <span data-ui-icon="wallet"></span><small>Ví</small>
+      </button>
+      <button type="button" data-action="openVIP" aria-label="VIP">
+        <span data-ui-icon="vip"></span><small>VIP</small>
+      </button>
+    </nav>
+
+    <section class="statHud" aria-label="Thông số người chơi">
+      <div class="statChip statCoins" title="Xu" aria-label="Xu">
+        <span class="statIcon" data-ui-icon="leaf"></span>
+        <span class="statCopy"><small>Xu</small><strong id="coins">0</strong></span>
+      </div>
+      <div class="statChip statGems" title="Gem" aria-label="Gem">
+        <span class="statIcon" data-ui-icon="gem"></span>
+        <span class="statCopy"><small>Gem</small><strong id="gems">0</strong></span>
+      </div>
+      <div class="statChip statVnd" title="Thưởng" aria-label="Thưởng">
+        <span class="statIcon" data-ui-icon="cash"></span>
+        <span class="statCopy"><small>Thưởng</small><strong><span id="vnd">0</span>đ</strong></span>
+      </div>
+      <div class="statChip statEnergy" title="Năng lượng" aria-label="Năng lượng">
+        <span class="statIcon" data-ui-icon="energy"></span>
+        <span class="statCopy"><small>Năng lượng</small><strong id="energy">0/0</strong></span>
+      </div>
+    </section>
+
+    <div id="worldClock"><span class="worldClockIcon"></span><span class="worldClockLabel"></span></div>
+    <section class="xpHud" aria-label="Kinh nghiệm">
+      <div class="medal"><span data-ui-icon="level"></span><strong id="level">0</strong></div><div class="xpHeader"><span id="xpLabel">Lv.0 · 0/100 XP</span></div>
+      <div class="xpBar"><div id="xpFill"></div></div>
+    </section>
+
+    <div id="joystickZone" aria-label="Cần điều khiển di chuyển"></div>
+    <div class="actionControls" aria-label="Điều khiển hành động">
+      <button id="interactBtn" class="interactBtn" type="button" data-action="interactNPC" aria-label="Tương tác">
+        <span class="contextKey" aria-hidden="true">E</span>
+        <span class="contextVerb">MỞ</span>
+      </button>
+      <div class="movementActionRow">
+        <button id="runBtn" class="runBtn" type="button" aria-label="Bật hoặc tắt chạy nhanh" aria-pressed="false">
+          <span class="runGlyph" aria-hidden="true">≫</span>
+          <span class="runLabel">CHẠY</span>
+        </button>
+        <button id="jumpBtn" class="jumpBtn" type="button" aria-label="Nhảy">
+          <span class="jumpArrow" aria-hidden="true">↑</span>
+          <span class="jumpLabel">NHẢY</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="itemHotbar" class="itemHotbar" aria-label="Thanh công cụ"></nav>
+    <div class="hint" id="hintText">Kéo vùng trống để xoay 360° · Seed mở shop · Đi tới Nhà Sell để bán · Mỗi ô đất là 1 slot · Chạm ô để trồng</div>
+
+    <section class="panel hidden" id="panel" aria-modal="true" role="dialog">
+      <div class="panelBackdrop" data-action="closePanel"></div>
+      <div class="panelBox">
+        <button class="close" type="button" data-action="closePanel" aria-label="Đóng">
+          <span data-ui-icon="close"></span>
+        </button>
+        <div id="panelContent"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    window.__bloomBootTimer = window.setTimeout(function () {
+      var text = document.getElementById('loadingText');
+      if (text && !window.__bloomBootReady) {
+        text.textContent = 'Không thể tải game. Hãy kiểm tra kết nối rồi bấm Ctrl + F5.';
+      }
+    }, 12000);
+  </script>
+  <script src="/src/tgLoginV124.js?v=8301"></script>
+  <script type="module" src="/src/main.js?v=8301"></script>
+</body>
+</html>

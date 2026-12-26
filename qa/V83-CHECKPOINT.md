@@ -1,0 +1,14 @@
+# BloomGarden V8.3 Alpha 1 — Hiên Vườn
+13/12/2026. Phát triển trên bản sao V8.2 Alpha 1 (SHA256 ZIP 65dae9621e7f9825344995db46f37f84a565800c8eb5ba03a07fc09f3f9bb6b3). Không đổi engine, mô hình dữ liệu, giá hoặc giới hạn. Chạy, bảo toàn dữ liệu, rollback: README.md. Dùng Node 24 để phát triển và npm run verify.
+
+## Đã sửa
+- client/index.html, styles/hud.css, veranda.css, premium-ui.css, journal.css và public/assets/veranda.png: nền lấy từ cảnh V8.2 do game dựng, HUD xanh rừng, giấy kem, nút vàng và chỉ báo xanh non. Gỡ responsive.css và ui_overhaul_v19148.css bị chồng quy tắc. Thêm kích thước theo chiều dọc/ngang, hỗ trợ reduced motion, bỏ blur khi hiển thị, animation tương tác chủ yếu transform/opacity.
+- src/ui: HUD và LoadingScreen cập nhật thanh bằng scaleX. Hotbar giữ node của ô không đổi; IconSet tái dùng atlas foliage.png cho 8 giống, biểu tượng mầm cho loại khác. PanelManager cập nhật khác biệt DOM khi làm mới cùng panel, vẫn dựng mẫu HTML trung gian khi máy chủ gửi danh sách mới. Chuyển panel khác thì thay nội dung panel. ToastManager gộp thông báo, bỏ đọc offsetWidth ép layout. Nhiệm vụ dùng tiến độ thực; kho lọc theo tên/bộ lọc; UIManager và Orchard mở khu trang trí. Chỉ bán viền luống, không phải shop nhà cửa. Xác nhận mua Bạc hà, thu tiền phía server và cho trang bị lại miễn phí. Các mẫu theo mùa phải mở khóa.
+- src/main.js, tgLoginV124.js, core/Game.js, input/MobileJoystick.js, ui/RotateOverlay.js, systems/InteractionSystem.js, vegetation/CropFeedback.js: vùng an toàn, giao diện OTP, nút xoay thu gọn, dự phòng khi không bắt được pointer, thời gian tới lúc chín theo giờ máy chủ.
+- scripts/local.js, package*.json, server/index.js, tests/integration.js: phiên bản. tests/client.mjs: kiểm tra shop, mua, trang bị lại, từ chối viền khóa, cây không bị mất.
+
+## Kiểm tra
+- Xem V83-verify.log và V83-save.log. Dùng DB thử tách biệt. Không đóng gói DB người chơi.
+- WebKitGTK Linux, WebGL phần mềm chạy game local thật. Đã xem ảnh HUD, kho, hạt giống, trang trí, sổ, nhiệm vụ và cài đặt. Đã sửa SVG ví quá lớn, hotbar hẹp che sẻng, mẫu luống bị tràn ngang và modal xác nhận mua vượt chiều rộng. Ảnh trước/sau mua sử dụng 300 → 220 xu trên hồ sơ thử. Không có thanh toán thật. Ảnh login chỉ tải giao diện web không gửi mã.
+- QA kiểm tra chiều rộng cuộn của panel và thành phần chính, giao nhau giữa nút HUD và cụm điều khiển; không kiểm hết mọi tài khoản, mọi độ dài tên và mọi keyboard. Hình tại viewport 3840×2160 không chứng minh 3D native 4K: renderer tự giảm độ phân giải. Không suy ra 60 FPS.
+- PointerEvent cảm ứng mô phỏng, kiểm tra lọc “ca rot”, cần, chạy, nhảy và chọn ô. Mô phỏng Telegram Android với insets 24+20 và đáy 16, kiểm tra callback rung. Chưa xác minh Telegram WebView, bàn phím mềm, rung, OTP trên máy thật. Bản local bỏ qua UID/OTP theo thiết kế cũ. Không nghiệm thu Windows hay phát hành thương mại.

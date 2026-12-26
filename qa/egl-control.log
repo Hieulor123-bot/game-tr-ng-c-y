@@ -1,0 +1,30 @@
+../R2
+{
+  "loadMs": 137.91018300000002,
+  "instances": 6185,
+  "visibleMeshEstimate": 311,
+  "cpuMeanMs": 0.23672566833333306,
+  "cpuP95Ms": 0.4342039999999656,
+  "rss": 75243520,
+  "heap": 16873960,
+  "frames": 1200
+}
+d4f16f94353e3bbb1eb01ea1707cf1c97650b126eb65f3f6f9fe2ab87c0d4e00  bench.bin
+llvmpipe (LLVM 19.1.7, 256 bits)
+192738 faces
+5.26042 FPS 190.099 ms
+../ship/V8
+{
+  "loadMs": 134.026927,
+  "instances": 6185,
+  "visibleMeshEstimate": 311,
+  "cpuMeanMs": 0.2942109991666653,
+  "cpuP95Ms": 0.5883059999999887,
+  "rss": 74424320,
+  "heap": 15698472,
+  "frames": 1200
+}
+d4f16f94353e3bbb1eb01ea1707cf1c97650b126eb65f3f6f9fe2ab87c0d4e00  bench.bin
+llvmpipe (LLVM 19.1.7, 256 bits)
+192738 faces
+6.09285 FPS 164.127 ms

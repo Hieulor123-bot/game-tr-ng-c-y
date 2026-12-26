@@ -1,0 +1,263 @@
+#joystickZone, .interactBtn, .jumpBtn, .runBtn { display: none !important; }
+
+#joystickZone {
+  position: fixed;
+  left: var(--safe-left);
+  bottom: var(--safe-bottom);
+  width: 250px;
+  height: 250px;
+  z-index: 80;
+  touch-action: none;
+}
+/* Native joystick: no external library or CDN dependency. */
+.nativeJoystickBase {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 112px;
+  height: 112px;
+  margin: -56px 0 0 -56px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .28);
+  border: 2px solid rgba(255, 255, 255, .16);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.15);
+  opacity: .55;
+  pointer-events: none;
+  transition: opacity .1s ease;
+}
+.nativeJoystickBase.isActive { opacity: 1; }
+.nativeJoystickKnob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 54px;
+  height: 54px;
+  margin: -27px 0 0 -27px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .66);
+  border: 2px solid rgba(255,255,255,.28);
+  box-shadow: 0 5px 14px rgba(0,0,0,.35);
+  will-change: transform;
+}
+
+/* Legacy nipple styling retained only for old cached pages. */
+.nipple .back {
+  background: rgba(0, 0, 0, 0.3) !important;
+  border: 2px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(4px);
+}
+.nipple .front {
+  background: rgba(0, 0, 0, 0.6) !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4) !important;
+}
+
+.actionControls {
+  position: fixed;
+  right: calc(22px + var(--safe-right));
+  bottom: calc(24px + var(--safe-bottom));
+  z-index: 82;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.movementActionRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.interactBtn, .jumpBtn, .runBtn {
+  pointer-events: auto;
+  color: rgba(255,255,255,.94);
+  font-weight: 900;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.interactBtn {
+  width: 68px;
+  height: 68px;
+  border: 3px solid rgba(255,255,255,.72);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #7fa66c, #557b50);
+  box-shadow: 0 13px 30px rgba(37,75,43,.34), inset 0 2px 0 rgba(255,255,255,.2);
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+
+/* Roblox-like action buttons: dark, soft and translucent. */
+.jumpBtn, .runBtn {
+  padding: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  border: 2px solid rgba(255,255,255,.30);
+  border-radius: 50%;
+  background: rgba(8,11,10,.58);
+  box-shadow: 0 10px 24px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.13);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  text-shadow: 0 2px 6px rgba(0,0,0,.75);
+  transition: transform .08s ease, background-color .12s ease, border-color .12s ease, opacity .12s ease;
+}
+
+.jumpBtn {
+  width: 88px;
+  height: 88px;
+}
+
+.runBtn {
+  width: 72px;
+  height: 72px;
+  opacity: .82;
+}
+
+.jumpBtn:hover, .runBtn:hover {
+  background: rgba(4,6,5,.68);
+  border-color: rgba(255,255,255,.42);
+}
+
+.jumpBtn.isPressed,
+.jumpBtn:active,
+.runBtn:active {
+  transform: scale(.90);
+  background: rgba(0,0,0,.76);
+}
+
+.runBtn.isActive {
+  opacity: 1;
+  background: rgba(0,0,0,.78);
+  border-color: rgba(255,255,255,.68);
+  box-shadow: 0 8px 22px rgba(0,0,0,.34), inset 0 0 0 2px rgba(255,255,255,.10);
+}
+
+.jumpArrow {
+  display: block;
+  margin-top: -4px;
+  font-size: 31px;
+  line-height: .9;
+}
+
+.jumpLabel, .runLabel {
+  display: block;
+  margin-top: 3px;
+  font-size: 10px;
+  letter-spacing: .07em;
+}
+
+.runGlyph {
+  display: block;
+  margin-top: -3px;
+  font-size: 27px;
+  line-height: .85;
+  letter-spacing: -.16em;
+  transform: translateX(-2px);
+}
+
+html.game-controls #joystickZone,
+html.game-controls .jumpBtn,
+html.game-controls .runBtn {
+  display: flex !important;
+}
+
+html.mobile-controls .interactBtn,
+html.desktop-controls .interactBtn.interactionAvailable {
+  display: block !important;
+}
+
+html.game-controls .itemHotbar {
+  bottom: calc(12px + var(--safe-bottom));
+}
+
+html.mobile-controls .hint { display: none; }
+html.portrait-blocked #joystickZone,
+html.portrait-blocked .interactBtn,
+html.portrait-blocked .jumpBtn,
+html.portrait-blocked .runBtn { display: none !important; }
+
+/* Contextual world interaction */
+.interactBtn:not(.interactionAvailable) {
+  opacity: .38;
+  filter: saturate(.65);
+}
+.interactBtn.interactionAvailable {
+  animation: interactionReady 1.5s ease-in-out infinite;
+}
+@keyframes interactionReady {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+
+/* Desktop keeps the Roblox-style controls compact so they do not cover the farm. */
+html.desktop-controls #joystickZone {
+  left: calc(24px + var(--safe-left));
+  bottom: calc(22px + var(--safe-bottom));
+  transform: scale(.86);
+  transform-origin: left bottom;
+  opacity: .78;
+}
+html.desktop-controls .actionControls {
+  right: calc(28px + var(--safe-right));
+  bottom: calc(24px + var(--safe-bottom));
+}
+html.desktop-controls .jumpBtn {
+  width: 78px;
+  height: 78px;
+  opacity: .82;
+}
+html.desktop-controls .runBtn {
+  width: 64px;
+  height: 64px;
+  opacity: .72;
+}
+html.desktop-controls .runBtn.isActive { opacity: .95; }
+
+@media (max-width: 900px), (max-height: 620px) {
+  #joystickZone {
+    left: calc(10px + var(--safe-left));
+    bottom: calc(8px + var(--safe-bottom));
+    transform: scale(.82);
+    transform-origin: left bottom;
+  }
+  .actionControls {
+    right: calc(12px + var(--safe-right));
+    bottom: calc(12px + var(--safe-bottom));
+    gap: 8px;
+  }
+  .movementActionRow { gap: 8px; }
+  .jumpBtn { width: 72px; height: 72px; }
+  .runBtn { width: 60px; height: 60px; }
+  .interactBtn { width: 58px; height: 58px; }
+}
+
+/* Low/software GPU mode: avoid expensive glass compositing over WebGL. */
+html.reduced-render-effects .jumpBtn,
+html.reduced-render-effects .runBtn,
+html.reduced-render-effects .itemHotbar,
+html.reduced-render-effects .hint,
+html.reduced-render-effects .statChip,
+html.reduced-render-effects .xpHud,
+html.reduced-render-effects .topHud,
+html.reduced-render-effects .utilityHud,
+html.reduced-render-effects .leftMenu button,
+html.reduced-render-effects .panelBackdrop,
+html.reduced-render-effects .panelBox,
+html.reduced-render-effects .loadingCard {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+html.reduced-render-effects .itemHotbar,
+html.reduced-render-effects .panelBox,
+html.reduced-render-effects .loadingCard {
+  box-shadow: 0 8px 22px rgba(0,0,0,.22);
+}
+

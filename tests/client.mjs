@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict';
+import {registerHooks,createRequire} from 'node:module';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const require=createRequire(import.meta.url);
+const three=new URL('../client/vendor/three.module.min.js',import.meta.url).href
+registerHooks({resolve(s,c,next){return s==='three'?{url:three,shortCircuit:true}:next(s,c)}})
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'bloom-ui-'));
+Object.assign(process.env,{DEV_AUTH:'true',LOCAL_FARM:'1',NODE_ENV:'test',DB_PATH:path.join(dir,'test.json'),JWT_SECRET:crypto.randomUUID()});
+const server=require('../server/index').createApp().listen(0,'127.0.0.1');
+try{
+ await new Promise(resolve=>server.once('listening',resolve));
+ const root='http://127.0.0.1:'+server.address().port;
+ globalThis.localStorage={getItem(k){return this[k]},setItem(k,v){this[k]=v}};
+ globalThis.window={localStorage,addEventListener(){},dispatchEvent(){},setTimeout,clearTimeout,location:{search:''}};
+ globalThis.document={querySelector:()=>true,getElementById:()=>null};
+ const {Game}=await import('../client/src/core/Game.js');
+ const {Renderer}=await import('../client/src/core/Renderer.js');
+ const {AuthBootstrap}=await import('../client/src/services/AuthBootstrap.js');
+ const {apiClient}=await import('../client/src/services/ApiClient.js');
+ const {orchard}=await import('../client/src/ui/Orchard.js');
+ const {PanelManager}=await import('../client/src/ui/PanelManager.js');
+ apiClient.baseUrl=root;
+ await AuthBootstrap.ensureAuthenticated();
+ const g=window.game=Object.create(Game.prototype);
+ g.seasons={apply(){}};let snapshot;
+ g.hud={update:d=>snapshot=d};
+ g.applyServerData(await apiClient.getMe());g.applyFarmData(await apiClient.getFarmState());
+ assert.equal(snapshot.coins,300);
+ const ac=new AbortController(),pm={};
+ const vi=await orchard(pm,ac.signal);assert(vi.includes('Sổ nông trại')&&vi.includes('carrot'));
+ await apiClient.plantSeed('plot_1','carrot');
+ localStorage.bloomLang='en';const en=await orchard(pm,ac.signal);
+ assert(en.includes('Farm journal')&&en.includes('progress'));
+ const panel=new PanelManager({getCropMeta:id=>g.getCropMeta(id)});
+ const bag=await panel.renderBag(ac.signal);assert(bag.includes('findCrop'));
+ console.log('PASS imports, real API login, HUD balance, VI/EN, sow and inventory templates');
+ const shop=await panel.renderShop(ac.signal);panel.clearShopCountdown();
+ assert(shop.includes('cropPortrait')&&shop.includes('data-buy-item'));
+ const decor=await orchard(panel,ac.signal,true);
+ assert(decor.includes('data-style="mint"')&&decor.includes('80 coins'));
+ const apply=style=>apiClient.request('/api/orchard',{method:'POST',body:JSON.stringify({op:'style',style,action_id:crypto.randomUUID()})});
+ assert.equal((await apply('mint')).earnedCoins,220);
+ await apply('plain');
+ const again=await apply('mint');assert.equal(again.earnedCoins,220);assert.equal(again.orchard.style,'mint');
+ await assert.rejects(apply('999'));
+ assert.equal((await apiClient.getFarmState()).garden[0].seedType,'carrot');
+ console.log('PASS atlas, decor purchase, free re-equip, locked trim rejection, planted crop preserved');
+ ac.abort();await assert.rejects(apiClient.getMe(ac.signal),e=>e.code==='REQUEST_ABORTED');
+ const old=apiClient.baseUrl;apiClient.baseUrl='http://127.0.0.1:1';
+ await assert.rejects(apiClient.getMe(),e=>e.code==='NETWORK_ERROR');
+ apiClient.baseUrl=old;assert.equal((await apiClient.getFarmState()).garden[0].seedType,'carrot');
+ console.log('PASS cancellation, unavailable endpoint and state after reconnect');
+ const r=Object.create(Renderer.prototype);r.qualityMode='ultra';r.instance={getContext:()=>({getParameter:()=>8192})};
+ for(const [w,h,dpr,expected] of [[3840,2160,1,3840],[1920,1080,2,3840],[844,390,2,1688],[390,844,2,780],[7680,4320,1,3840]]){
+  Object.assign(window,{innerWidth:w,innerHeight:h,devicePixelRatio:dpr});
+  assert.equal(Math.floor(w*r.getSafePixelRatio(1)),expected);
+ }
+ console.log('PASS resolution arithmetic for five viewports, no WebGL context');
+ const {readDB,writeDB}=require('../server/systems/db');
+ const d=readDB(),u=d.users.dev_user;
+ u.earnedCoins=500;writeDB(d);
+ const buy=await apiClient.request('/api/orchard',{method:'POST',body:JSON.stringify({op:'greenhouse',action_id:crypto.randomUUID()})});
+ assert.equal(buy.earnedCoins,50);
+ const green=await apiClient.plantSeed('plot_2','carrot');assert.equal(green.plot.growMs,54000);assert(green.plot.wateredAt);
+ console.log('PASS greenhouse upgrade and automatic watering');
+ const {processSuccessfulPayment,reconcileRefund}=require('../server/systems/starsSystem');
+ const db=readDB();db.starInvoices.push({id:'sample',userId:u.id,telegramId:u.id,payload:'test',stars:10,gems:100,status:'created'});writeDB(db);
+ const payment={telegram_payment_charge_id:'offline-fixture',invoice_payload:'test',currency:'XTR',total_amount:10};
+ assert((await processSuccessfulPayment({fromId:u.id,payment})).ok);
+ assert(!(await reconcileRefund({...payment,total_amount:99})).ok);
+ assert.equal((await reconcileRefund(payment)).removed,100);
+ assert((await reconcileRefund(payment)).duplicate);
+ assert.equal(readDB().users.dev_user.paidGems,0);
+ console.log('PASS offline receipt fixture, wrong price rejection, single reversal, duplicate refund');
+}finally{server.close();fs.rmSync(dir,{recursive:true,force:true})}

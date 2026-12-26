@@ -1,0 +1,10 @@
+{
+  "loadMs": 131.70680600000003,
+  "instances": 6113,
+  "visibleMeshEstimate": 356,
+  "cpuMeanMs": 0.24614939916666606,
+  "cpuP95Ms": 0.5720739999999864,
+  "rss": 75296768,
+  "heap": 21755656,
+  "frames": 1200
+}

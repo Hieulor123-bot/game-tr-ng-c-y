@@ -1,0 +1,116 @@
+{
+  "version": "8.3.0-alpha.1",
+  "ok": true,
+  "passed": 27,
+  "failed": 0,
+  "results": [
+    {
+      "name": "health and static client",
+      "ok": true
+    },
+    {
+      "name": "same-origin CORS allowed and foreign origin blocked",
+      "ok": true
+    },
+    {
+      "name": "dev auth issues usable JWT",
+      "ok": true
+    },
+    {
+      "name": "sensitive endpoints require JWT",
+      "ok": true
+    },
+    {
+      "name": "asset manifest matches unified crop registry",
+      "ok": true
+    },
+    {
+      "name": "gear API ignores forged body userId",
+      "ok": true
+    },
+    {
+      "name": "every canonical crop can be planted, ripened, and harvested",
+      "ok": true
+    },
+    {
+      "name": "old crop aliases migrate to canonical IDs",
+      "ok": true
+    },
+    {
+      "name": "shop purchase is server authoritative and purchased seed is plantable",
+      "ok": true
+    },
+    {
+      "name": "shop and exchange reject fractional repeat counts",
+      "ok": true
+    },
+    {
+      "name": "weighted fruit, Heavy Water, and single-fruit harvest are linked",
+      "ok": true
+    },
+    {
+      "name": "partial and all-fruit harvest use the same XP-per-fruit rule",
+      "ok": true
+    },
+    {
+      "name": "fake ad claim fails; provider-verified event can be claimed once",
+      "ok": true
+    },
+    {
+      "name": "OTP verification creates a user and returns JWT",
+      "ok": true
+    },
+    {
+      "name": "Telegram initData validation rejects stale/tampered data",
+      "ok": true
+    },
+    {
+      "name": "Telegram Stars payment is idempotent even with a second charge ID",
+      "ok": true
+    },
+    {
+      "name": "withdraw policy is identical for web/bot service and reject refunds the full cost once",
+      "ok": true
+    },
+    {
+      "name": "withdraw approval is idempotent and admin API is protected",
+      "ok": true
+    },
+    {
+      "name": "exchange response updates compatibility fields and task progress is server-side",
+      "ok": true
+    },
+    {
+      "name": "VIP purchase is authenticated and updates Gem/energy state",
+      "ok": true
+    },
+    {
+      "name": "duplicate action replays the first response without a second economy mutation",
+      "ok": true
+    },
+    {
+      "name": "25 simultaneous identical buys can mutate the economy only once",
+      "ok": true
+    },
+    {
+      "name": "full bag blocks seed purchase without consuming coins or rotation stock",
+      "ok": true
+    },
+    {
+      "name": "single-fruit endpoint cannot exceed the 40-slot bag",
+      "ok": true
+    },
+    {
+      "name": "reusing an action id with a different payload is rejected",
+      "ok": true
+    },
+    {
+      "name": "sell price is recalculated server-side and duplicate fruit ids are removed",
+      "ok": true
+    },
+    {
+      "name": "corrupt DB recovers from backup",
+      "ok": true
+    }
+  ]
+}

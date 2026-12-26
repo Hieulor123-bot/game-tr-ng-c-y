@@ -1,0 +1,1602 @@
+{
+ "files": {
+  "PATCH_V19_1_4_3_MOBILE_UX_HARVEST_SYNC.md": {
+   "bytes": 3662,
+   "lines": 82
+  },
+  "DESIGN_SYNC_V4_1_HOTFIX_REPORT.md": {
+   "bytes": 862,
+   "lines": 24
+  },
+  "CHANGELOG_VISUAL_PART1.md": {
+   "bytes": 1239,
+   "lines": 25
+  },
+  "START_BLOOM.ps1": {
+   "bytes": 6435,
+   "lines": null
+  },
+  "HANDOFF_COMPREHENSIVE.md": {
+   "bytes": 9044,
+   "lines": 269
+  },
+  "CHAY_BOT_LOCAL_TEST.bat": {
+   "bytes": 2245,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_1_4_4.md": {
+   "bytes": 1742,
+   "lines": 53
+  },
+  "MO_LINK_WEB_TAM.cmd": {
+   "bytes": 307,
+   "lines": null
+  },
+  "BLOOMGARDEN_V61_PERFORMANCE_REPORT.json": {
+   "bytes": 2692,
+   "lines": null
+  },
+  "BLOOMGARDEN_8CROPS_4PHASE_V5_4K_128X_REPORT.md": {
+   "bytes": 3827,
+   "lines": 69
+  },
+  "TEST_RESULTS_V19_1_5_1.md": {
+   "bytes": 527,
+   "lines": 11
+  },
+  "FILES_CHANGED_V19_1_5_0.md": {
+   "bytes": 516,
+   "lines": 18
+  },
+  "RUN_BLOOM.cmd": {
+   "bytes": 890,
+   "lines": null
+  },
+  "PATCH_03_2_DARK_ACTION_BUTTONS.md": {
+   "bytes": 545,
+   "lines": 8
+  },
+  "PATCH_V19_1_4_10_BANK_RESTOCK_WALLET.md": {
+   "bytes": 2343,
+   "lines": 57
+  },
+  "PATCH_V19_1_5_2_IN_GAME_SELL_40_SLOT_LIVING_MAP.md": {
+   "bytes": 475,
+   "lines": 8
+  },
+  "WHAT_I_BUILT.md": {
+   "bytes": 2526,
+   "lines": 54
+  },
+  "FILES_CHANGED_V18_1.md": {
+   "bytes": 965,
+   "lines": 35
+  },
+  "PATCH_V19_1_4_4_FARM_HOME_ADMIN_COMMANDS.md": {
+   "bytes": 3123,
+   "lines": 117
+  },
+  "UPGRADE_SUMMARY_V18.md": {
+   "bytes": 5385,
+   "lines": 156
+  },
+  "00_READ_THIS_FIRST.md": {
+   "bytes": 10232,
+   "lines": 479
+  },
+  "DESIGN_SYNC_V4_REPORT.md": {
+   "bytes": 1682,
+   "lines": 20
+  },
+  "CROP_STUDIO_BASELINE_REPORT.md": {
+   "bytes": 1496,
+   "lines": 26
+  },
+  "FILES_CHANGED_V19_1_4_4.md": {
+   "bytes": 833,
+   "lines": 44
+  },
+  "SET_ADMIN_UID.ps1": {
+   "bytes": 2218,
+   "lines": null
+  },
+  "UI_UPDATE_PROMPT_MODERN_RURAL_CHILL.md": {
+   "bytes": 7023,
+   "lines": 205
+  },
+  "RUN_CROP_STUDIO.bat": {
+   "bytes": 320,
+   "lines": null
+  },
+  "PATCH_01_AUTH_API_BASELINE.md": {
+   "bytes": 946,
+   "lines": 19
+  },
+  "FILES_CHANGED_PHASE32.md": {
+   "bytes": 283,
+   "lines": 11
+  },
+  "OPEN_GAME_PC_LANDSCAPE.cmd": {
+   "bytes": 827,
+   "lines": null
+  },
+  "BLOOMGARDEN_V61_SYSTEM_METRICS.json": {
+   "bytes": 1060,
+   "lines": null
+  },
+  "MANUS_VISUAL_UPGRADE_BRIEF_V19163.md": {
+   "bytes": 3002,
+   "lines": 41
+  },
+  "README_PART1_COMPLETE.md": {
+   "bytes": 996,
+   "lines": 41
+  },
+  "CLEAN_R2_CHANGELOG.md": {
+   "bytes": 2551,
+   "lines": 39
+  },
+  "BLOOMGARDEN_V61_8CROPS_4PHASE_CONTACT.png": {
+   "bytes": 1651704,
+   "lines": null
+  },
+  "TEST_RESULTS_V18_5.md": {
+   "bytes": 307,
+   "lines": 9
+  },
+  "MO_ENV.bat": {
+   "bytes": 244,
+   "lines": null
+  },
+  "CROP_FAMILY_BASELINE.json": {
+   "bytes": 7672,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_6.md": {
+   "bytes": 822,
+   "lines": 35
+  },
+  "TEST_RESULTS_V19_1_4_6.md": {
+   "bytes": 1165,
+   "lines": 25
+  },
+  "CHANGELOG_VISUAL_INTEGRATION.md": {
+   "bytes": 2535,
+   "lines": 46
+  },
+  "START_TELEGRAM_QUICK_TUNNEL.ps1": {
+   "bytes": 9162,
+   "lines": null
+  },
+  "KIEM_TRA_TELEGRAM.cmd": {
+   "bytes": 1666,
+   "lines": null
+  },
+  "FIX_TELEGRAM_POLLING_AUTO.cmd": {
+   "bytes": 5812,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_8.md": {
+   "bytes": 777,
+   "lines": 13
+  },
+  "CROP_FAMILY_BASELINE.md": {
+   "bytes": 1970,
+   "lines": 28
+  },
+  "PATCH_V18_3_WORLD_CAMERA_FARM.md": {
+   "bytes": 1565,
+   "lines": 31
+  },
+  "MODEL_REFINEMENT_V61_RESULTS.json": {
+   "bytes": 71550,
+   "lines": null
+  },
+  "README_GPT_CHECKPOINT.md": {
+   "bytes": 876,
+   "lines": 30
+  },
+  "package-lock.json": {
+   "bytes": 121963,
+   "lines": null
+  },
+  "SET_LOCAL_PORT.ps1": {
+   "bytes": 1219,
+   "lines": null
+  },
+  "CAP_NHAT_VAO_C_BLOOMGARDEN.cmd": {
+   "bytes": 809,
+   "lines": null
+  },
+  "DUNG_WEB_TAM.cmd": {
+   "bytes": 122,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_2.md": {
+   "bytes": 704,
+   "lines": 35
+  },
+  "BLOOMGARDEN_V6_PERFORMANCE_REPORT.json": {
+   "bytes": 2686,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_1_2.md": {
+   "bytes": 633,
+   "lines": 14
+  },
+  "CAI_ADMIN_UID.cmd": {
+   "bytes": 190,
+   "lines": null
+  },
+  "cloudflared-quick-tunnel.log": {
+   "bytes": 3574500,
+   "lines": null
+  },
+  "BLOOMGARDEN_V611_STREAM_SAFE_FIX_REPORT.md": {
+   "bytes": 2117,
+   "lines": 35
+  },
+  "R2_SOURCE_MANIFEST.json": {
+   "bytes": 30600,
+   "lines": null
+  },
+  "CHAY_LOCAL_9261.cmd": {
+   "bytes": 1567,
+   "lines": null
+  },
+  "PATCH_LOCAL_PORT_9261.md": {
+   "bytes": 520,
+   "lines": 20
+  },
+  "BLOOMGARDEN_V611_REGRESSION_REPORT.json": {
+   "bytes": 5154,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_0.md": {
+   "bytes": 734,
+   "lines": 14
+  },
+  "STOP_BLOOM.ps1": {
+   "bytes": 2387,
+   "lines": null
+  },
+  "PATCH_V18_1_PART1_CLEAN_AUDIT.md": {
+   "bytes": 1070,
+   "lines": 20
+  },
+  "CHECK_CROP_STUDIO_GEOMETRY.bat": {
+   "bytes": 382,
+   "lines": null
+  },
+  "CROP_STUDIO_README.md": {
+   "bytes": 2548,
+   "lines": 59
+  },
+  "CLEAN_R2_DEEP_ANALYSIS.md": {
+   "bytes": 3260,
+   "lines": 38
+  },
+  "PATCH_V18_4_STANDALONE_64_PLOTS.md": {
+   "bytes": 1601,
+   "lines": 30
+  },
+  "KIEM_TRA_V19_1_5_1_1.cmd": {
+   "bytes": 925,
+   "lines": null
+  },
+  "FILES_CHANGED_PHASE31.md": {
+   "bytes": 559,
+   "lines": 18
+  },
+  "OPEN_GAME_PC_LANDSCAPE.bat": {
+   "bytes": 975,
+   "lines": null
+  },
+  "PATCH_V18_8_1_CROP_AUDIT_FIX.md": {
+   "bytes": 1127,
+   "lines": 37
+  },
+  "PART1_DEEP_POLISH_REPORT.md": {
+   "bytes": 7037,
+   "lines": 245
+  },
+  "PATCH_V19_1_5_3_LARGE_CROPS_GRAPE_TRELLIS.md": {
+   "bytes": 395,
+   "lines": 7
+  },
+  "TEST_RESULTS_V19_1_4_2.md": {
+   "bytes": 1950,
+   "lines": 44
+  },
+  "STATUS_BLOOM.ps1": {
+   "bytes": 607,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_1_4_10.md": {
+   "bytes": 1098,
+   "lines": 26
+  },
+  "PATCH_02_UI_MODERN_RURAL.md": {
+   "bytes": 1529,
+   "lines": 37
+  },
+  "CHANGELOG_GPT_PART1.md": {
+   "bytes": 1738,
+   "lines": 22
+  },
+  "BLOOMGARDEN_V6_REPAIR_DEPENDENCIES.json": {
+   "bytes": 14079,
+   "lines": null
+  },
+  "TEST_RESULTS_PHASE3.md": {
+   "bytes": 445,
+   "lines": 10
+  },
+  "BLOOMGARDEN_V6_SYSTEM_METRICS.json": {
+   "bytes": 1056,
+   "lines": null
+  },
+  "BLOOMGARDEN_V611_8CROPS_4PHASE_CONTACT.png": {
+   "bytes": 1651704,
+   "lines": null
+  },
+  "TEST_RESULTS.json": {
+   "bytes": 2877,
+   "lines": null
+  },
+  "AUDIT_CONFLICT_REPORT_V19.1.6.3.md": {
+   "bytes": 3169,
+   "lines": 41
+  },
+  "FILES_CHANGED.md": {
+   "bytes": 1297,
+   "lines": 23
+  },
+  "TAO_WEB_TAM_1_LAN.cmd": {
+   "bytes": 440,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_3.md": {
+   "bytes": 837,
+   "lines": 39
+  },
+  "BLOOMGARDEN_V61_BOTANICAL_4K_REPORT.md": {
+   "bytes": 3692,
+   "lines": 48
+  },
+  "PATCH_V18_1_AUDIT_OPTIMIZATION.md": {
+   "bytes": 2900,
+   "lines": 63
+  },
+  "PATCH_V19_1_4_1_FINAL_BUGFIX.md": {
+   "bytes": 976,
+   "lines": 16
+  },
+  "CHANGELOG_VISUAL_UPGRADE_V19.1.6.1.md": {
+   "bytes": 4336,
+   "lines": 39
+  },
+  "TEST_RESULTS_LOCAL_PORT_9261.md": {
+   "bytes": 968,
+   "lines": 30
+  },
+  "MODEL_REFINEMENT_V5_RESULTS.json": {
+   "bytes": 37291,
+   "lines": null
+  },
+  "CLEAN_PACKAGE_R2.json": {
+   "bytes": 310,
+   "lines": null
+  },
+  "SETUP_AND_RUN_BLOOM.cmd": {
+   "bytes": 3002,
+   "lines": null
+  },
+  "BLOOMGARDEN_V6_ULTRA_4K_LIFE_FX_REPORT.md": {
+   "bytes": 6116,
+   "lines": 57
+  },
+  "PATCH_V19_1_4_6_FREE_CAMERA_CONTEXT_ACTIONS.md": {
+   "bytes": 2902,
+   "lines": 70
+  },
+  "TEST_RESULTS_V18_1.md": {
+   "bytes": 800,
+   "lines": 18
+  },
+  "RUN_BG_3D_STUDIO.bat": {
+   "bytes": 423,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_1_4_8.md": {
+   "bytes": 1212,
+   "lines": 29
+  },
+  "INSTALL_STARTUP_TASK.ps1": {
+   "bytes": 1387,
+   "lines": null
+  },
+  "PATCH_03_1_PERFORMANCE_ROBLOX_CONTROLS.md": {
+   "bytes": 941,
+   "lines": 15
+  },
+  "UNINSTALL_STARTUP_TASK.ps1": {
+   "bytes": 429,
+   "lines": null
+  },
+  "BG_3D_STUDIO_README.md": {
+   "bytes": 1670,
+   "lines": 37
+  },
+  "START_BLOOM_NO_TELEGRAM.cmd": {
+   "bytes": 164,
+   "lines": null
+  },
+  "PATCH_V19_1_3_MOBILE_LANDSCAPE_UI.md": {
+   "bytes": 635,
+   "lines": 10
+  },
+  "INSTALL_NODE_AND_RUN.ps1": {
+   "bytes": 4557,
+   "lines": null
+  },
+  "TEST_RESULTS_PHASE31.md": {
+   "bytes": 968,
+   "lines": 18
+  },
+  "INSTALL_NODE_AND_RUN.cmd": {
+   "bytes": 137,
+   "lines": null
+  },
+  "MANUS_READ_FIRST_CONTINUE_PART1.md": {
+   "bytes": 9235,
+   "lines": 450
+  },
+  "FILES_CHANGED_PHASE2_UI.md": {
+   "bytes": 689,
+   "lines": 28
+  },
+  "BUILD_INFO.json": {
+   "bytes": 1225,
+   "lines": null
+  },
+  "PACKAGE_MANIFEST.sha256": {
+   "bytes": 7712,
+   "lines": null
+  },
+  "INSTALL_WINDOWS_2022.ps1": {
+   "bytes": 2151,
+   "lines": null
+  },
+  "CROP_STUDIO_BASELINE_16_MODELS.json": {
+   "bytes": 6063,
+   "lines": null
+  },
+  "README_PATCH_NOTES.md": {
+   "bytes": 1559,
+   "lines": 26
+  },
+  "KNOWN_LIMITATIONS_GPT_PART1.md": {
+   "bytes": 501,
+   "lines": 7
+  },
+  "TEST_RESULTS_GPT_PART1.md": {
+   "bytes": 981,
+   "lines": 41
+  },
+  "BLOOMGARDEN_V6_REGRESSION_REPORT.json": {
+   "bytes": 7999,
+   "lines": null
+  },
+  "STOP_TELEGRAM_QUICK_TUNNEL.cmd": {
+   "bytes": 104,
+   "lines": null
+  },
+  "PATCH_V19_1_4_2_PERFORMANCE_HARDENING.md": {
+   "bytes": 3735,
+   "lines": 95
+  },
+  "START_TELEGRAM_QUICK_TUNNEL.cmd": {
+   "bytes": 144,
+   "lines": null
+  },
+  "CHECK_ERROR_BLOOM.cmd": {
+   "bytes": 1881,
+   "lines": null
+  },
+  "VISUAL_TEST_RESULTS.md": {
+   "bytes": 1178,
+   "lines": 25
+  },
+  "BLOOMGARDEN_V5_1_FALSE_FAIL_FIX_REPORT.md": {
+   "bytes": 2195,
+   "lines": 50
+  },
+  "PATCH_V19_1_4_8_PREMIUM_FARM_UI.md": {
+   "bytes": 2155,
+   "lines": 59
+  },
+  "DESIGN_SYNC_METRICS.json": {
+   "bytes": 6394,
+   "lines": null
+  },
+  "PATCH_V19_1_4_7_TELEGRAM_POLLING_HARDENING.md": {
+   "bytes": 1508,
+   "lines": 33
+  },
+  "PATCH_V18_2_TOUCH_GEAR_PLANTING_FIX.md": {
+   "bytes": 2070,
+   "lines": 39
+  },
+  "PATCH_V19_1_2_TEMP_WEB_HELPER.md": {
+   "bytes": 540,
+   "lines": 8
+  },
+  "TEST_RESULTS_PHASE2_UI.md": {
+   "bytes": 862,
+   "lines": 30
+  },
+  "PATCH_V18_9_ECONOMY_RARITY_LIMITS.md": {
+   "bytes": 2596,
+   "lines": 62
+  },
+  "TEST_RESULTS_V18_3.md": {
+   "bytes": 612,
+   "lines": 17
+  },
+  "DUNG_WEB_TAM.ps1": {
+   "bytes": 954,
+   "lines": null
+  },
+  "PATCH_V19_1_5_0_LIVING_WORLD_DAY_NIGHT.md": {
+   "bytes": 1676,
+   "lines": 29
+  },
+  "MODEL_REFINEMENT_V6_RESULTS.json": {
+   "bytes": 38880,
+   "lines": null
+  },
+  "TEST_RESULTS_PHASE32.md": {
+   "bytes": 489,
+   "lines": 12
+  },
+  "PATCH_03_SHOP_INVENTORY_HOTBAR.md": {
+   "bytes": 768,
+   "lines": 22
+  },
+  "PATCH_V19_1_5_1_1_INSTALL_CACHE_REPAIR.md": {
+   "bytes": 481,
+   "lines": 13
+  },
+  "PATCH_V19_1_5_1_FREE_CAMERA_NPC_SELL.md": {
+   "bytes": 572,
+   "lines": 9
+  },
+  "PATCH_V19_1_4_5_CAMERA_DEPTH_VISIBILITY_FIX.md": {
+   "bytes": 1274,
+   "lines": 24
+  },
+  "PATCH_V18_8_3_CROP_RUNTIME_OPTIMIZATION.md": {
+   "bytes": 758,
+   "lines": 27
+  },
+  "TAO_WEB_TAM_1_LAN.ps1": {
+   "bytes": 11668,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_10.md": {
+   "bytes": 708,
+   "lines": 29
+  },
+  "TEST_RESULTS_V18_4.md": {
+   "bytes": 1249,
+   "lines": 31
+  },
+  "BLOOMGARDEN_V61_REGRESSION_REPORT.json": {
+   "bytes": 4745,
+   "lines": null
+  },
+  "package.json": {
+   "bytes": 5289,
+   "lines": null
+  },
+  "INSTALL_V19_1_5_1_1.log": {
+   "bytes": 124,
+   "lines": null
+  },
+  "FILES_CHANGED_V19_1_4_5.md": {
+   "bytes": 480,
+   "lines": 15
+  },
+  "TEST_RESULTS_V18_9.md": {
+   "bytes": 1431,
+   "lines": 27
+  },
+  "README_DEPLOY_WINDOWS_2022.md": {
+   "bytes": 2606,
+   "lines": 55
+  },
+  "PATCH_V18_5_CARROT_WHEAT_AUDIT.md": {
+   "bytes": 967,
+   "lines": 20
+  },
+  "TEST_RESULTS_V19_1_4_3.md": {
+   "bytes": 1570,
+   "lines": 36
+  },
+  "PATCH_V18_1_UI_REORDER_SEMANTIC_FIX.md": {
+   "bytes": 643,
+   "lines": 11
+  },
+  "AUDIT_FIX_REPORT_V19.1.6.2.md": {
+   "bytes": 6464,
+   "lines": 73
+  },
+  "TEST_RESULTS_V19_1_4_5.md": {
+   "bytes": 865,
+   "lines": 16
+  },
+  "PATCH_V19_0_ROTATING_SEED_GEAR_SHOPS.md": {
+   "bytes": 1199,
+   "lines": 32
+  },
+  "STOP_TELEGRAM_QUICK_TUNNEL.ps1": {
+   "bytes": 683,
+   "lines": null
+  },
+  "TEST_RESULTS_V19_1_5_0.md": {
+   "bytes": 749,
+   "lines": 17
+  },
+  "PATCH_V18_8_2_CROP_RUNTIME_FIX.md": {
+   "bytes": 1242,
+   "lines": 32
+  },
+  "tools/CLEAN_UPDATE_R2.ps1": {
+   "bytes": 11574,
+   "lines": null
+  },
+  "tools/bg-3d-studio-server.mjs": {
+   "bytes": 4358,
+   "lines": null
+  },
+  "tools/crop-studio-server.mjs": {
+   "bytes": 2344,
+   "lines": null
+  },
+  "tools/cloudflared.exe": {
+   "bytes": 54213360,
+   "lines": null
+  },
+  "tests/integration.js": {
+   "bytes": 26562,
+   "lines": 648
+  },
+  "server/index.js": {
+   "bytes": 10982,
+   "lines": 302
+  },
+  "admin/index.html": {
+   "bytes": 6588,
+   "lines": 143
+  },
+  "scripts/check-v611-design-lock.js": {
+   "bytes": 8295,
+   "lines": 132
+  },
+  "scripts/check-v1912-model-runtime.js": {
+   "bytes": 4681,
+   "lines": 109
+  },
+  "scripts/check-v61-package.js": {
+   "bytes": 2764,
+   "lines": 64
+  },
+  "scripts/check-v61-performance.js": {
+   "bytes": 3014,
+   "lines": 63
+  },
+  "scripts/check-crop-checker-compat.js": {
+   "bytes": 971,
+   "lines": 19
+  },
+  "scripts/check-v19153-crop-scale-runtime.js": {
+   "bytes": 3205,
+   "lines": 58
+  },
+  "scripts/check-v1912-db-runtime.js": {
+   "bytes": 4193,
+   "lines": 109
+  },
+  "scripts/check-ui-phase2.js": {
+   "bytes": 2191,
+   "lines": 41
+  },
+  "scripts/check-bloom-v6-ultra.js": {
+   "bytes": 10786,
+   "lines": 179
+  },
+  "scripts/check-crop-model-quality-v6.js": {
+   "bytes": 10030,
+   "lines": 144
+  },
+  "scripts/check-phase3.js": {
+   "bytes": 2310,
+   "lines": 37
+  },
+  "scripts/check-bloom-v61-botanical.js": {
+   "bytes": 11142,
+   "lines": 183
+  },
+  "scripts/refine-crop-models-v6.js": {
+   "bytes": 14297,
+   "lines": 269
+  },
+  "scripts/check-clean-v6.js": {
+   "bytes": 1165,
+   "lines": 30
+  },
+  "scripts/check-v181.js": {
+   "bytes": 4755,
+   "lines": 60
+  },
+  "scripts/check-v19161.js": {
+   "bytes": 1199,
+   "lines": 21
+  },
+  "scripts/check-v6-performance.js": {
+   "bytes": 3001,
+   "lines": 63
+  },
+  "scripts/check-v19150.js": {
+   "bytes": 3143,
+   "lines": 50
+  },
+  "scripts/check-v6-repair-package.js": {
+   "bytes": 2242,
+   "lines": 50
+  },
+  "scripts/check-clean-v61.js": {
+   "bytes": 1075,
+   "lines": 24
+  },
+  "scripts/check-phase31.js": {
+   "bytes": 4024,
+   "lines": 54
+  },
+  "scripts/check-client-v17.js": {
+   "bytes": 4615,
+   "lines": 119
+  },
+  "scripts/check-v187.js": {
+   "bytes": 2322,
+   "lines": 45
+  },
+  "scripts/check-v19151.js": {
+   "bytes": 1836,
+   "lines": 26
+  },
+  "scripts/check-v6-regression.js": {
+   "bytes": 2008,
+   "lines": 52
+  },
+  "scripts/check-v19162.js": {
+   "bytes": 5848,
+   "lines": 115
+  },
+  "scripts/check-v189.js": {
+   "bytes": 6612,
+   "lines": 167
+  },
+  "scripts/check-v1911.js": {
+   "bytes": 3645,
+   "lines": 88
+  },
+  "scripts/check-step3-player-npc-r3.js": {
+   "bytes": 6532,
+   "lines": 123
+  },
+  "scripts/check-v1912-economy-runtime.js": {
+   "bytes": 2185,
+   "lines": 47
+  },
+  "scripts/check-esm-client.js": {
+   "bytes": 1233,
+   "lines": 48
+  },
+  "scripts/check.js": {
+   "bytes": 1271,
+   "lines": 42
+  },
+  "scripts/check-crop-studio-geometry.mjs": {
+   "bytes": 4851,
+   "lines": null
+  },
+  "scripts/check-v1912-antidupe-runtime.js": {
+   "bytes": 3366,
+   "lines": 100
+  },
+  "scripts/check-v186.js": {
+   "bytes": 2149,
+   "lines": 43
+  },
+  "scripts/check-crop-model-quality-v5.js": {
+   "bytes": 8481,
+   "lines": 138
+  },
+  "scripts/check-phase32.js": {
+   "bytes": 2025,
+   "lines": 37
+  },
+  "scripts/check-crop-family-progression.mjs": {
+   "bytes": 3421,
+   "lines": null
+  },
+  "scripts/check-clean-r2.js": {
+   "bytes": 5406,
+   "lines": 92
+  },
+  "scripts/check-v184.js": {
+   "bytes": 5089,
+   "lines": 71
+  },
+  "scripts/check-crop-model-quality-v61.js": {
+   "bytes": 11696,
+   "lines": 153
+  },
+  "scripts/refine-crop-models-v61.js": {
+   "bytes": 18269,
+   "lines": 342
+  },
+  "scripts/check-v182.js": {
+   "bytes": 4241,
+   "lines": 56
+  },
+  "scripts/check-v19152.js": {
+   "bytes": 1022,
+   "lines": 4
+  },
+  "scripts/check-v185.js": {
+   "bytes": 2732,
+   "lines": 41
+  },
+  "scripts/check-v19163.js": {
+   "bytes": 5870,
+   "lines": 127
+  },
+  "scripts/check-v190.js": {
+   "bytes": 3241,
+   "lines": 70
+  },
+  "scripts/check-v61-regression.js": {
+   "bytes": 2078,
+   "lines": 54
+  },
+  "scripts/check-crop-model-runtime.js": {
+   "bytes": 6353,
+   "lines": 121
+  },
+  "scripts/refine-crop-models-v5.js": {
+   "bytes": 12532,
+   "lines": 246
+  },
+  "scripts/check-crop-runtime.js": {
+   "bytes": 3821,
+   "lines": 123
+  },
+  "scripts/check-v183.js": {
+   "bytes": 6350,
+   "lines": 61
+  },
+  "client/index.html": {
+   "bytes": 8352,
+   "lines": 174
+  },
+  "client/manifest.webmanifest": {
+   "bytes": 226,
+   "lines": null
+  },
+  "docs/BLOOM_UPDATE_LOG.md": {
+   "bytes": 21149,
+   "lines": 578
+  },
+  "docs/STEP2_PATH_LAYOUT_HOTFIX_R3.md": {
+   "bytes": 1101,
+   "lines": 33
+  },
+  "docs/PART1_VISUAL_SOURCE_ANALYSIS.md": {
+   "bytes": 3274,
+   "lines": 45
+  },
+  "docs/SEED_SHOP_V151_LOG.md": {
+   "bytes": 566,
+   "lines": 21
+  },
+  "docs/STEP3_PLAYER_NPC_MOVEMENT_R3_DEEP_ANALYSIS.md": {
+   "bytes": 6225,
+   "lines": 145
+  },
+  "docs/PART1_VISUAL_FILES_CHANGED.md": {
+   "bytes": 1345,
+   "lines": 52
+  },
+  "docs/TERMINAL_COMMANDS.md": {
+   "bytes": 13936,
+   "lines": 673
+  },
+  "docs/STEP1_CROP_VISUAL_HOTFIX_R3.md": {
+   "bytes": 974,
+   "lines": 26
+  },
+  "docs/ASSET_PIPELINE_V150.md": {
+   "bytes": 1272,
+   "lines": 58
+  },
+  "docs/PART1_VISUAL_ARCHITECTURE.md": {
+   "bytes": 2274,
+   "lines": 35
+  },
+  "server/routes/shopRoutes.js": {
+   "bytes": 7630,
+   "lines": 230
+  },
+  "server/routes/farmRoutes.js": {
+   "bytes": 9295,
+   "lines": 292
+  },
+  "server/routes/boostRoutes.js": {
+   "bytes": 5163,
+   "lines": 170
+  },
+  "server/routes/adminRoutes.js": {
+   "bytes": 4910,
+   "lines": 140
+  },
+  "server/routes/weightRoutes.js": {
+   "bytes": 4438,
+   "lines": 150
+  },
+  "server/routes/authRoutes.js": {
+   "bytes": 1926,
+   "lines": 52
+  },
+  "server/routes/gameRoutes.js": {
+   "bytes": 1447,
+   "lines": 45
+  },
+  "server/routes/petRoutes.js": {
+   "bytes": 2402,
+   "lines": 96
+  },
+  "server/routes/acodeRoutes.js": {
+   "bytes": 478,
+   "lines": 13
+  },
+  "server/routes/gearsRoutes.js": {
+   "bytes": 10871,
+   "lines": 307
+  },
+  "server/routes/adRoutes.js": {
+   "bytes": 4774,
+   "lines": 139
+  },
+  "server/routes/starsRoutes.js": {
+   "bytes": 4533,
+   "lines": 125
+  },
+  "server/routes/vipRoutes.js": {
+   "bytes": 1927,
+   "lines": 69
+  },
+  "server/routes/sellRoutes.js": {
+   "bytes": 4265,
+   "lines": 80
+  },
+  "server/routes/walletRoutes.js": {
+   "bytes": 5253,
+   "lines": 154
+  },
+  "server/routes/otpRoutes.js": {
+   "bytes": 7673,
+   "lines": 217
+  },
+  "server/routes/tasksRoutes.js": {
+   "bytes": 3449,
+   "lines": 86
+  },
+  "server/config/energy.js": {
+   "bytes": 478,
+   "lines": 29
+  },
+  "server/config/plants.js": {
+   "bytes": 66,
+   "lines": 2
+  },
+  "server/config/shop.js": {
+   "bytes": 337,
+   "lines": 11
+  },
+  "server/config/vip.js": {
+   "bytes": 566,
+   "lines": 28
+  },
+  "server/config/boost.js": {
+   "bytes": 733,
+   "lines": 41
+  },
+  "server/config/pets.js": {
+   "bytes": 723,
+   "lines": 11
+  },
+  "server/config/rarity.js": {
+   "bytes": 1224,
+   "lines": 44
+  },
+  "server/config/tasks.js": {
+   "bytes": 557,
+   "lines": 8
+  },
+  "server/config/acodes.js": {
+   "bytes": 182,
+   "lines": 12
+  },
+  "server/config/mutations.js": {
+   "bytes": 732,
+   "lines": 11
+  },
+  "server/config/economy.js": {
+   "bytes": 587,
+   "lines": 26
+  },
+  "server/config/weight.js": {
+   "bytes": 542,
+   "lines": 13
+  },
+  "server/config/crops.js": {
+   "bytes": 15402,
+   "lines": 365
+  },
+  "server/config/gears.js": {
+   "bytes": 4328,
+   "lines": 163
+  },
+  "server/config/ads.js": {
+   "bytes": 84,
+   "lines": 5
+  },
+  "server/config/stars.js": {
+   "bytes": 659,
+   "lines": 32
+  },
+  "server/config/levels.js": {
+   "bytes": 641,
+   "lines": 39
+  },
+  "server/config/exchange.js": {
+   "bytes": 351,
+   "lines": 15
+  },
+  "server/config/shopRotation.js": {
+   "bytes": 1231,
+   "lines": 41
+  },
+  "server/systems/energySystem.js": {
+   "bytes": 1885,
+   "lines": 83
+  },
+  "server/systems/user.js": {
+   "bytes": 5414,
+   "lines": 142
+  },
+  "server/systems/telegramAuth.js": {
+   "bytes": 1757,
+   "lines": 49
+  },
+  "server/systems/adminCommands.js": {
+   "bytes": 20766,
+   "lines": 630
+  },
+  "server/systems/ids.js": {
+   "bytes": 316,
+   "lines": 11
+  },
+  "server/systems/telegramNotify.js": {
+   "bytes": 34910,
+   "lines": 860
+  },
+  "server/systems/inventoryCapacity.js": {
+   "bytes": 1257,
+   "lines": 32
+  },
+  "server/systems/asyncRouteGuard.js": {
+   "bytes": 2708,
+   "lines": 82
+  },
+  "server/systems/walletSystem.js": {
+   "bytes": 10971,
+   "lines": 313
+  },
+  "server/systems/auth.js": {
+   "bytes": 2295,
+   "lines": 83
+  },
+  "server/systems/harvestWeight.js": {
+   "bytes": 5646,
+   "lines": 177
+  },
+  "server/systems/otpMessage.js": {
+   "bytes": 810,
+   "lines": 31
+  },
+  "server/systems/vipSystem.js": {
+   "bytes": 1517,
+   "lines": 71
+  },
+  "server/systems/rate.js": {
+   "bytes": 1500,
+   "lines": 50
+  },
+  "server/systems/antiDupe.js": {
+   "bytes": 6283,
+   "lines": 199
+  },
+  "server/systems/cropSystem.js": {
+   "bytes": 14382,
+   "lines": 412
+  },
+  "server/systems/requestContext.js": {
+   "bytes": 358,
+   "lines": 15
+  },
+  "server/systems/db.js": {
+   "bytes": 7104,
+   "lines": 223
+  },
+  "server/systems/acode.js": {
+   "bytes": 2390,
+   "lines": 55
+  },
+  "server/systems/starsSystem.js": {
+   "bytes": 5204,
+   "lines": 136
+  },
+  "server/systems/fruitPriceTable.js": {
+   "bytes": 2895,
+   "lines": 95
+  },
+  "server/systems/xpSystem.js": {
+   "bytes": 1716,
+   "lines": 77
+  },
+  "server/systems/shopRotation.js": {
+   "bytes": 4158,
+   "lines": 142
+  },
+  "client/bg-3d-studio/styles.css": {
+   "bytes": 6544,
+   "lines": 1
+  },
+  "client/bg-3d-studio/index.html": {
+   "bytes": 9636,
+   "lines": 173
+  },
+  "client/bg-3d-studio/app.js": {
+   "bytes": 40151,
+   "lines": 162
+  },
+  "client/vendor/three.module.min.js": {
+   "bytes": 670681,
+   "lines": 6
+  },
+  "client/crop-studio/styles.css": {
+   "bytes": 6140,
+   "lines": 8
+  },
+  "client/crop-studio/index.html": {
+   "bytes": 9527,
+   "lines": 224
+  },
+  "client/crop-studio/targets.js": {
+   "bytes": 3098,
+   "lines": 61
+  },
+  "client/crop-studio/app.js": {
+   "bytes": 33935,
+   "lines": 474
+  },
+  "client/src/tgLoginV124.js": {
+   "bytes": 9638,
+   "lines": 252
+  },
+  "client/src/main.js": {
+   "bytes": 612,
+   "lines": 16
+  },
+  "client/styles/animations.css": {
+   "bytes": 431,
+   "lines": 4
+  },
+  "client/styles/premium-ui.css": {
+   "bytes": 6437,
+   "lines": 58
+  },
+  "client/styles/controls.css": {
+   "bytes": 6458,
+   "lines": 263
+  },
+  "client/styles/bloom_asset_system_v1.css": {
+   "bytes": 1693,
+   "lines": 76
+  },
+  "client/styles/ui_overhaul_v19148.css": {
+   "bytes": 18629,
+   "lines": 591
+  },
+  "client/styles/auth.css": {
+   "bytes": 3010,
+   "lines": 133
+  },
+  "client/styles/ui_overhaul_v19163.css": {
+   "bytes": 29499,
+   "lines": 678
+  },
+  "client/styles/ui_mobile_hotfix_v19163.css": {
+   "bytes": 5175,
+   "lines": 123
+  },
+  "client/styles/base.css": {
+   "bytes": 4659,
+   "lines": 136
+  },
+  "client/styles/hud.css": {
+   "bytes": 13538,
+   "lines": 465
+  },
+  "client/styles/responsive.css": {
+   "bytes": 19110,
+   "lines": 646
+  },
+  "client/styles/panels.css": {
+   "bytes": 21513,
+   "lines": 514
+  },
+  "client/bg-3d-studio/references/pineapple.png": {
+   "bytes": 2099634,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/corn.png": {
+   "bytes": 2072905,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/watermelon.png": {
+   "bytes": 2339740,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/design-profiles.json": {
+   "bytes": 5019,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/cabbage.png": {
+   "bytes": 2079400,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/tomato.png": {
+   "bytes": 2185008,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/grape.png": {
+   "bytes": 2182632,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/wheat.png": {
+   "bytes": 2079285,
+   "lines": null
+  },
+  "client/bg-3d-studio/references/carrot.png": {
+   "bytes": 2110935,
+   "lines": null
+  },
+  "client/public/assets/crops/crops.json": {
+   "bytes": 20016,
+   "lines": null
+  },
+  "client/crop-studio/references/carrot_p1.png": {
+   "bytes": 1948035,
+   "lines": null
+  },
+  "client/crop-studio/references/wheat_p1.png": {
+   "bytes": 1894119,
+   "lines": null
+  },
+  "client/src/input/TouchInput.js": {
+   "bytes": 529,
+   "lines": 20
+  },
+  "client/src/input/MobileJoystick.js": {
+   "bytes": 9117,
+   "lines": 192
+  },
+  "client/src/input/PointerInput.js": {
+   "bytes": 536,
+   "lines": 16
+  },
+  "client/src/input/InputManager.js": {
+   "bytes": 3230,
+   "lines": 92
+  },
+  "client/src/input/KeyboardInput.js": {
+   "bytes": 715,
+   "lines": 20
+  },
+  "client/src/world/BarnBuilder.js": {
+   "bytes": 1713,
+   "lines": 41
+  },
+  "client/src/world/GrassBuilder.js": {
+   "bytes": 1427,
+   "lines": 34
+  },
+  "client/src/world/TerrainBuilder.js": {
+   "bytes": 3947,
+   "lines": 94
+  },
+  "client/src/world/LivingDetailBuilder.js": {
+   "bytes": 1784,
+   "lines": 23
+  },
+  "client/src/world/FarmWorld.js": {
+   "bytes": 5619,
+   "lines": 117
+  },
+  "client/src/world/WorldPropsBuilder.js": {
+   "bytes": 20901,
+   "lines": 435
+  },
+  "client/src/world/FarmHouseBuilder.js": {
+   "bytes": 6279,
+   "lines": 125
+  },
+  "client/src/world/PondBuilder.js": {
+   "bytes": 10467,
+   "lines": 220
+  },
+  "client/src/world/FarmPlotBuilder.js": {
+   "bytes": 9564,
+   "lines": 209
+  },
+  "client/src/world/TreeBuilder.js": {
+   "bytes": 4358,
+   "lines": 107
+  },
+  "client/src/world/DirtPathBuilder.js": {
+   "bytes": 2395,
+   "lines": 63
+  },
+  "client/src/world/FenceBuilder.js": {
+   "bytes": 4201,
+   "lines": 104
+  },
+  "client/src/services/PlayerService.js": {
+   "bytes": 241,
+   "lines": 13
+  },
+  "client/src/services/AuthBootstrap.js": {
+   "bytes": 3278,
+   "lines": 94
+  },
+  "client/src/services/AuthService.js": {
+   "bytes": 452,
+   "lines": 20
+  },
+  "client/src/services/ApiClient.js": {
+   "bytes": 8881,
+   "lines": 248
+  },
+  "client/src/environment/FogSystem.js": {
+   "bytes": 720,
+   "lines": 20
+  },
+  "client/src/environment/WorldTimeSystem.js": {
+   "bytes": 3662,
+   "lines": 91
+  },
+  "client/src/environment/EnvironmentAnimator.js": {
+   "bytes": 9261,
+   "lines": 207
+  },
+  "client/src/environment/AmbientLifeSystem.js": {
+   "bytes": 6055,
+   "lines": 163
+  },
+  "client/src/environment/SkySystem.js": {
+   "bytes": 9282,
+   "lines": 235
+  },
+  "client/src/environment/LightingSystem.js": {
+   "bytes": 4708,
+   "lines": 134
+  },
+  "client/src/ui/RotateOverlay.js": {
+   "bytes": 4790,
+   "lines": 112
+  },
+  "client/src/ui/UIManager.js": {
+   "bytes": 3005,
+   "lines": 89
+  },
+  "client/src/ui/Hotbar.js": {
+   "bytes": 7420,
+   "lines": 181
+  },
+  "client/src/ui/PanelManager.js": {
+   "bytes": 49378,
+   "lines": 827
+  },
+  "client/src/ui/HUD.js": {
+   "bytes": 2978,
+   "lines": 69
+  },
+  "client/src/ui/LoadingScreen.js": {
+   "bytes": 1493,
+   "lines": 39
+  },
+  "client/src/ui/IconSet.js": {
+   "bytes": 4082,
+   "lines": 37
+  },
+  "client/src/ui/ToastManager.js": {
+   "bytes": 4109,
+   "lines": 106
+  },
+  "client/src/core/Renderer.js": {
+   "bytes": 10891,
+   "lines": 285
+  },
+  "client/src/core/ResourceCache.js": {
+   "bytes": 1314,
+   "lines": 44
+  },
+  "client/src/core/GameLoop.js": {
+   "bytes": 1865,
+   "lines": 59
+  },
+  "client/src/core/DeviceProfile.js": {
+   "bytes": 1209,
+   "lines": 26
+  },
+  "client/src/core/MobileDisplayMode.js": {
+   "bytes": 6799,
+   "lines": 166
+  },
+  "client/src/core/SceneManager.js": {
+   "bytes": 583,
+   "lines": 23
+  },
+  "client/src/core/Game.js": {
+   "bytes": 20820,
+   "lines": 478
+  },
+  "client/src/core/EventBus.js": {
+   "bytes": 560,
+   "lines": 24
+  },
+  "client/src/core/DebugPerf.js": {
+   "bytes": 1696,
+   "lines": 57
+  },
+  "client/src/core/Config.js": {
+   "bytes": 237,
+   "lines": 9
+  },
+  "client/src/camera/FarmCamera.js": {
+   "bytes": 2223,
+   "lines": 59
+  },
+  "client/src/camera/OrbitCamera.js": {
+   "bytes": 15931,
+   "lines": 404
+  },
+  "client/src/camera/CameraBounds.js": {
+   "bytes": 672,
+   "lines": 20
+  },
+  "client/src/systems/InteractionSystem.js": {
+   "bytes": 6250,
+   "lines": 145
+  },
+  "client/src/systems/PlantingSystem.js": {
+   "bytes": 37363,
+   "lines": 857
+  },
+  "client/src/systems/CropModelBuilder.js": {
+   "bytes": 82536,
+   "lines": 1583
+  },
+  "client/src/items/SeedPacketFactory.js": {
+   "bytes": 4116,
+   "lines": 111
+  },
+  "client/src/player/PlayerModelBuilder.js": {
+   "bytes": 4977,
+   "lines": 93
+  },
+  "client/src/player/PlayerMovement.js": {
+   "bytes": 6539,
+   "lines": 154
+  },
+  "client/src/player/Player.js": {
+   "bytes": 767,
+   "lines": 23
+  },
+  "client/src/player/PlayerAnimator.js": {
+   "bytes": 6225,
+   "lines": 136
+  },
+  "client/src/data/cropVisuals.js": {
+   "bytes": 1902,
+   "lines": 31
+  },
+  "client/src/data/mapConfig.js": {
+   "bytes": 880,
+   "lines": 27
+  },
+  "client/src/data/uiConfig.js": {
+   "bytes": 265,
+   "lines": 12
+  },
+  "client/src/data/livingDetailLayout.js": {
+   "bytes": 5582,
+   "lines": 3
+  },
+  "client/src/data/playerConfig.js": {
+   "bytes": 226,
+   "lines": 12
+  },
+  "client/src/data/visualConfig.js": {
+   "bytes": 884,
+   "lines": 41
+  },
+  "docs/legacy-handoff/HANDOFF_COMPREHENSIVE.md": {
+   "bytes": 9044,
+   "lines": 269
+  },
+  "docs/legacy-handoff/00_READ_THIS_FIRST.md": {
+   "bytes": 9885,
+   "lines": 473
+  },
+  "docs/legacy-handoff/README_PART1_COMPLETE.md": {
+   "bytes": 996,
+   "lines": 41
+  },
+  "docs/legacy-handoff/PART1_DEEP_POLISH_REPORT.md": {
+   "bytes": 7037,
+   "lines": 245
+  },
+  "docs/legacy-handoff/MANUS_READ_FIRST_CONTINUE_PART1.md": {
+   "bytes": 9235,
+   "lines": 450
+  }
+ },
+ "identical": [
+  [
+   "HANDOFF_COMPREHENSIVE.md",
+   "docs/legacy-handoff/HANDOFF_COMPREHENSIVE.md"
+  ],
+  [
+   "README_PART1_COMPLETE.md",
+   "docs/legacy-handoff/README_PART1_COMPLETE.md"
+  ],
+  [
+   "BLOOMGARDEN_V61_8CROPS_4PHASE_CONTACT.png",
+   "BLOOMGARDEN_V611_8CROPS_4PHASE_CONTACT.png"
+  ],
+  [
+   "PART1_DEEP_POLISH_REPORT.md",
+   "docs/legacy-handoff/PART1_DEEP_POLISH_REPORT.md"
+  ],
+  [
+   "MANUS_READ_FIRST_CONTINUE_PART1.md",
+   "docs/legacy-handoff/MANUS_READ_FIRST_CONTINUE_PART1.md"
+  ]
+ ]
+}

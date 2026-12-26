@@ -1,0 +1,11 @@
+{
+  "name": "Bloom Garden 3D",
+  "short_name": "BloomGarden",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#263b2c",
+  "theme_color": "#1f3225",
+  "icons": []
+}

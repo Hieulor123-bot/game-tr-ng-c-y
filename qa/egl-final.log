@@ -1,0 +1,26 @@
+{
+  "loadMs": 103.05529399999999,
+  "instances": 6113,
+  "visibleMeshEstimate": 356,
+  "cpuMeanMs": 0.16371878416666769,
+  "cpuP95Ms": 0.21509799999995494,
+  "rss": 77012992,
+  "heap": 19128744,
+  "frames": 1200
+}
+llvmpipe (LLVM 19.1.7, 256 bits)
+193084 faces
+15.5239 FPS 64.4167 ms
+{
+  "loadMs": 155.94391000000002,
+  "instances": 6113,
+  "visibleMeshEstimate": 313,
+  "cpuMeanMs": 0.18452562416666643,
+  "cpuP95Ms": 0.27651300000002266,
+  "rss": 72192000,
+  "heap": 21892512,
+  "frames": 1200
+}
+llvmpipe (LLVM 19.1.7, 256 bits)
+191298 faces
+12.4623 FPS 80.242 ms

@@ -1,0 +1,133 @@
+.bloomAuthOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow: auto;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(244, 229, 180, 0.18), transparent 36%),
+    linear-gradient(145deg, rgba(74, 105, 61, 0.97), rgba(42, 67, 36, 0.98));
+  color: #31432c;
+  font-family: Inter, ui-rounded, "Segoe UI", sans-serif;
+}
+
+.bloomAuthCard {
+  width: min(440px, 100%);
+  padding: 30px;
+  border: 1px solid rgba(111, 129, 83, 0.22);
+  border-radius: 30px;
+  background: rgba(248, 244, 232, 0.97);
+  box-shadow: 0 24px 70px rgba(24, 42, 20, 0.28);
+  text-align: center;
+}
+
+.bloomAuthMark {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 12px;
+  border-radius: 24px;
+  background: #e8dfb8;
+  font-size: 40px;
+}
+
+.bloomAuthTitle {
+  margin: 0;
+  color: #527148;
+  font-size: clamp(30px, 6vw, 44px);
+  letter-spacing: -0.04em;
+}
+
+.bloomAuthDescription {
+  max-width: 34ch;
+  margin: 12px auto 24px;
+  color: #788273;
+  line-height: 1.55;
+}
+
+.bloomAuthLabel {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 14px;
+  color: #53604e;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.bloomAuthInput {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d8d3c2;
+  border-radius: 17px;
+  padding: 15px 16px;
+  background: #fffdf7;
+  color: #34452f;
+  font: inherit;
+  font-size: 18px;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.bloomAuthInput:focus {
+  border-color: #7fa36b;
+  box-shadow: 0 0 0 4px rgba(127, 163, 107, 0.17);
+}
+
+.bloomAuthStatus {
+  min-height: 22px;
+  margin: 4px 0 12px;
+  color: #6c795f;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.bloomAuthStatus[data-type="error"] { color: #b45e4f; }
+.bloomAuthStatus[data-type="success"] { color: #4f8758; }
+.bloomAuthStatus[data-type="loading"] { color: #95763d; }
+
+.bloomAuthButton {
+  width: 100%;
+  min-height: 54px;
+  border: 0;
+  border-radius: 17px;
+  padding: 13px 18px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease;
+}
+
+.bloomAuthButton:hover { filter: brightness(1.025); }
+.bloomAuthButton:active { transform: translateY(1px) scale(0.995); }
+.bloomAuthButton:focus-visible { outline: 3px solid rgba(95, 125, 78, 0.35); outline-offset: 3px; }
+.bloomAuthButton:disabled { cursor: wait; opacity: 0.62; }
+
+.bloomAuthPrimary {
+  color: #fbfff7;
+  background: linear-gradient(180deg, #88ac74, #73995f);
+  box-shadow: 0 9px 22px rgba(85, 119, 68, 0.24);
+}
+
+.bloomAuthSecondary {
+  margin-top: 10px;
+  color: #4b5f42;
+  background: #e7e2ca;
+}
+
+.bloomAuthNote {
+  margin: 18px 0 0;
+  color: #8a9183;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media (max-width: 560px) {
+  .bloomAuthOverlay { padding: 14px; }
+  .bloomAuthCard { padding: 24px 20px; border-radius: 25px; }
+  .bloomAuthMark { width: 64px; height: 64px; border-radius: 20px; font-size: 34px; }
+}

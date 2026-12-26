@@ -1,0 +1,49 @@
+{
+  "loadMs": 147.069713,
+  "instances": 6185,
+  "visibleMeshEstimate": 311,
+  "cpuMeanMs": 0.25132378499999886,
+  "cpuP95Ms": 0.5073789999999008,
+  "rss": 72323072,
+  "heap": 20351560,
+  "frames": 1200
+}
+low {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36214, far: 60 }
+}
+auto {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36214, far: 60 }
+}
+medium {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36202, far: 54 }
+}
+high {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 166, triangles: 58830, far: 38 }
+}
+ultra {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 194, triangles: 81462, far: 24 }
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(!replaced.visible)
+
+    at Module.dump (file://RC2/tests/repro.mjs:36:32)
+    at async file://RC2/tests/scene.mjs:30:20 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

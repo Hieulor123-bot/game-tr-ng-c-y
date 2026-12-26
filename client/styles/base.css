@@ -1,0 +1,136 @@
+:root {
+  --forest-950: #233227;
+  --forest-900: #2f4633;
+  --forest-800: #3d5b40;
+  --forest-700: #56734f;
+  --sage-600: #6f8f62;
+  --sage-500: #86a875;
+  --sage-300: #b9cda9;
+  --cream-50: #fffdf7;
+  --cream-100: #f6f0e4;
+  --cream-200: #ece2d1;
+  --wheat-400: #dcbf73;
+  --wheat-300: #e8d49c;
+  --olive-600: #6b7c4a;
+  --olive-500: #7d8f5a;
+  --beige-100: #f5f0e6;
+  --beige-200: #e8dfce;
+  --soil-600: #8a6246;
+  --soil-500: #9a7254;
+  --earth-900: #2a1f15;
+  --text-main: #2f3c31;
+  --text-muted: #6f786d;
+  --panel: rgba(255, 252, 245, 0.94);
+  --panel-strong: rgba(250, 245, 234, 0.98);
+  --panel-border: rgba(68, 92, 65, 0.18);
+  --panel-glass: rgba(248, 244, 234, 0.88);
+  --shadow-soft: 0 18px 50px rgba(34, 53, 37, 0.20);
+  --shadow-small: 0 8px 24px rgba(35, 53, 37, 0.14);
+  --shadow-glow: 0 4px 20px rgba(111, 143, 98, 0.18);
+  --shadow-deep: 0 12px 36px rgba(25, 45, 29, 0.28);
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 15px;
+  --radius-sm: 11px;
+  --radius-xs: 8px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; height: 100dvh; overflow: hidden; overscroll-behavior: none; }
+body {
+  background: #dce9d3;
+  color: var(--text-main);
+  font-family: Inter, "Segoe UI", ui-rounded, system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
+}
+button, input, select { font: inherit; }
+button { -webkit-appearance: none; appearance: none; }
+button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(111, 143, 98, .42);
+  outline-offset: 3px;
+}
+#game3d { position: relative; width: 100%; height: 100%; height: 100dvh; isolation: isolate; }
+#gameCanvas { display: block; width: 100%; height: 100%; outline: none; }
+.hidden { display: none !important; }
+.uiIcon, .itemSvgIcon {
+  display: block;
+  width: 1.2em;
+  height: 1.2em;
+  flex: 0 0 auto;
+}
+
+#loadingScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(255,255,255,.72), transparent 30%),
+    radial-gradient(circle at 80% 76%, rgba(220,191,115,.18), transparent 34%),
+    linear-gradient(155deg, #c8ddb8, #87aa76 57%, #5f7d59);
+  transition: opacity .4s ease, visibility .4s ease;
+}
+#loadingScreen.isLeaving { opacity: 0; visibility: hidden; }
+.loadingCard {
+  width: min(440px, 92vw);
+  padding: 36px 34px 32px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,.76);
+  border-radius: 32px;
+  background: rgba(255,252,245,.92);
+  box-shadow: 0 26px 90px rgba(30,50,33,.28);
+  backdrop-filter: blur(16px);
+}
+.loadingLogo {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 12px;
+  border-radius: 24px;
+  color: var(--forest-800);
+  background: linear-gradient(145deg, #e8efdc, #d5e3c8);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 10px 28px rgba(67,93,59,.16);
+  font-size: 38px;
+  animation: floatLogo 2.2s ease-in-out infinite;
+}
+.loadingLogo .uiIcon { width: 38px; height: 38px; }
+.loadingEyebrow {
+  color: var(--sage-600) !important;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.loadingCard h1 { margin-top: 5px; font-size: clamp(30px, 5vw, 43px); color: var(--forest-900); letter-spacing: -.035em; }
+.loadingCard p { margin-top: 8px; color: var(--text-muted); }
+.loadingBar { height: 11px; margin-top: 24px; overflow: hidden; border-radius: 999px; background: rgba(74,116,70,.14); }
+#loadingFill { width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--sage-600), #b9ce83); transition: width .25s ease; }
+#loadingRetry { margin-top: 20px; padding: 12px 18px; border: 0; border-radius: 14px; color: white; background: var(--forest-700); cursor: pointer; }
+
+/* Dedicated world gesture layer. It sits above WebGL and below every HUD control. */
+#gameCanvas { pointer-events: none; }
+.cameraTouchZone {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+  -webkit-tap-highlight-color: transparent;
+}
+.cameraTouchZone.isOrbiting { cursor: grabbing; }
+html.portrait-blocked .cameraTouchZone,
+
+html.gear-use-mode .cameraTouchZone { cursor: crosshair; }
+
+.loadingVersion { display:block; margin-bottom:8px; color:rgba(49,68,46,.62); font-size:12px; letter-spacing:.08em; font-weight:700; }

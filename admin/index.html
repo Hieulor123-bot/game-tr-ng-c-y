@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bloom Garden Admin</title>
+  <style>
+    body{margin:0;background:#0a0e0b;color:#e2f0e4;font-family:Arial,sans-serif;padding:16px}
+    input,button{padding:10px;border-radius:8px;margin:4px;border:1px solid #33473a}
+    input{background:#0f1712;color:#fff}button{font-weight:800;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}
+    .card{background:#111814;border:1px solid #1e2e20;border-radius:12px;padding:12px;margin:10px 0}
+    .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.pending{color:#eab308}.approved{color:#22c55e}.rejected{color:#ef4444}
+    .actions{display:flex;gap:6px;flex-wrap:wrap}.muted{color:#9fb1a3}.error{color:#ff7b7b;white-space:pre-wrap}
+  </style>
+</head>
+<body>
+  <h1>🌸 Bloom Garden Admin</h1>
+  <div class="card">
+    <label for="key">ADMIN_KEY</label>
+    <input id="key" type="password" autocomplete="current-password" placeholder="Nhập ADMIN_KEY" />
+    <div class="actions">
+      <button id="loadWithdraws" type="button">Load Rút</button>
+      <button id="loadTopups" type="button">Load Nạp</button>
+    </div>
+    <div id="status" class="muted">Khóa chỉ giữ trong tab hiện tại, không ghi vào source.</div>
+  </div>
+
+  <section class="card"><button id="metrics">Tổng quan</button><div id="summary"></div></section>
+  <h2>💸 Withdraws</h2>
+  <div id="withdraws">Chưa tải.</div>
+  <h2>💎 Topups</h2>
+  <div id="topups">Chưa tải.</div>
+
+  <script>
+    "use strict";
+    const BASE = location.origin;
+    const q = selector => document.querySelector(selector);
+    const money = value => Number(value || 0).toLocaleString("vi-VN") + "đ";
+
+    function headers(){
+      return { "Content-Type":"application/json", "x-admin-key":q("#key").value.trim() };
+    }
+
+    async function api(path, options = {}){
+      const response = await fetch(BASE + path, { ...options, headers:{...headers(), ...(options.headers || {})} });
+      const data = await response.json().catch(() => ({error:"INVALID_RESPONSE"}));
+      if (!response.ok) throw new Error(data.error || data.message || `HTTP ${response.status}`);
+      return data;
+    }
+
+    function text(tag, value, className){
+      const el = document.createElement(tag);
+      el.textContent = String(value ?? "");
+      if (className) el.className = className;
+      return el;
+    }
+
+    function button(label, handler){
+      const el = document.createElement("button");
+      el.type = "button";
+      el.textContent = label;
+      el.addEventListener("click", handler);
+      return el;
+    }
+
+    function noteInput(prefix, id){
+      const input = document.createElement("input");
+      input.id = `${prefix}-${id}`;
+      input.placeholder = "Ghi chú admin";
+      input.maxLength = 300;
+      return input;
+    }
+
+    async function loadWithdraws(){
+      const root = q("#withdraws");
+      root.textContent = "Đang tải...";
+      try {
+        const data = await api("/api/admin/withdraws?status=pending");
+        root.replaceChildren();
+        for (const w of data.withdraws || []) {
+          const card = document.createElement("div"); card.className = "card";
+          const top = document.createElement("div"); top.className = "row";
+          top.append(text("b", w.id), text("b", w.status, w.status));
+          card.append(top);
+          card.append(text("div", `👤 ${w.userId}`));
+          card.append(text("div", `💰 ${money(w.amountVND)} | phí ${money(w.fee)}`));
+          card.append(text("div", `🏦 ${w.method} - ${w.accountInfo?.account || ""} - ${w.accountInfo?.name || ""}`));
+          const note = noteInput("note", w.id); card.append(note);
+          const actions = document.createElement("div"); actions.className = "actions";
+          actions.append(
+            button("✅ Duyệt", () => updateWithdraw(w.id, "approve", note.value)),
+            button("❌ Từ chối + hoàn ví", () => updateWithdraw(w.id, "reject", note.value))
+          );
+          card.append(actions); root.append(card);
+        }
+        if (!(data.withdraws || []).length) root.textContent = "Không có lệnh rút.";
+      } catch (err) { root.replaceChildren(text("div", err.message, "error")); }
+    }
+
+    async function updateWithdraw(id, action, note){
+      try {
+        await api(`/api/admin/withdraws/${encodeURIComponent(id)}/${action}`, {method:"POST", body:JSON.stringify({note})});
+        q("#status").textContent = `Đã ${action === "approve" ? "duyệt" : "từ chối"} ${id}`;
+        await loadWithdraws();
+      } catch (err) { q("#status").textContent = err.message; q("#status").className = "error"; }
+    }
+
+    async function loadTopups(){
+      const root = q("#topups"); root.textContent = "Đang tải...";
+      try {
+        const data = await api("/api/admin/topups?status=pending");
+        root.replaceChildren();
+        for (const t of data.topups || []) {
+          const card = document.createElement("div"); card.className = "card";
+          const top = document.createElement("div"); top.className = "row";
+          top.append(text("b", t.id), text("b", t.status, t.status)); card.append(top);
+          card.append(text("div", `👤 ${t.userId}`));
+          card.append(text("div", `💰 ${money(t.amountVND)} → ${Number(t.gemsWillReceive || 0).toLocaleString("vi-VN")}💎`));
+          card.append(text("div", `Method: ${t.method || ""} | Code: ${t.transferCode || ""}`));
+          const note = noteInput("tnote", t.id); card.append(note);
+          const actions = document.createElement("div"); actions.className = "actions";
+          actions.append(
+            button("✅ Duyệt nạp", () => updateTopup(t.id, "approve", note.value)),
+            button("❌ Từ chối", () => updateTopup(t.id, "reject", note.value))
+          );
+          card.append(actions); root.append(card);
+        }
+        if (!(data.topups || []).length) root.textContent = "Không có lệnh nạp.";
+      } catch (err) { root.replaceChildren(text("div", err.message, "error")); }
+    }
+
+    async function updateTopup(id, action, note){
+      try {
+        await api(`/api/admin/topups/${encodeURIComponent(id)}/${action}`, {method:"POST", body:JSON.stringify({note})});
+        q("#status").textContent = `Đã xử lý ${id}`;
+        await loadTopups();
+      } catch (err) { q("#status").textContent = err.message; q("#status").className = "error"; }
+    }
+
+    q("#loadWithdraws").addEventListener("click", loadWithdraws);
+    q("#loadTopups").addEventListener("click", loadTopups);
+    q("#metrics").onclick=async()=>{try{const d=await api("/api/admin/metrics");q("#summary").textContent=["Tài khoản "+d.users,"Mở sổ hôm nay "+d.daily,"Quay lại từ hôm qua "+d.returned+"/"+d.yesterday,"Stars đã thu trong hóa đơn còn lưu "+d.retainedPaidStars,"Lỗi 5xx từ lúc chạy "+d.errors,...Object.entries(d.actions).map(([k,v])=>k+" "+v)].join(" · ")}catch(e){q("#summary").textContent=e.message}};
+  </script>
+</body>
+</html>

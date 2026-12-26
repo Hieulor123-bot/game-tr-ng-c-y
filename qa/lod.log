@@ -1,0 +1,31 @@
+{
+  "loadMs": 149.56669300000001,
+  "instances": 6185,
+  "visibleMeshEstimate": 311,
+  "cpuMeanMs": 0.2070488058333331,
+  "cpuP95Ms": 0.35745800000000827,
+  "rss": 72749056,
+  "heap": 21767648,
+  "frames": 1200
+}
+low {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36214, far: 60 }
+}
+auto {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36214, far: 60 }
+}
+medium {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 138, triangles: 36202, far: 54 }
+}
+high {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 166, triangles: 58830, far: 38 }
+}
+ultra {
+  before: { meshes: 311, triangles: 192738, far: 0 },
+  after: { meshes: 194, triangles: 81462, far: 24 }
+}
+PASS distance, UV, switch, approach, clear

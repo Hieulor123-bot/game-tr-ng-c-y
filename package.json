@@ -1,0 +1,31 @@
+{
+  "name": "bloom-garden",
+  "version": "8.3.0-alpha.1",
+  "description": "Bloom Garden | Four Seasons - Web release candidate",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "local": "node scripts/local.js",
+    "check": "node scripts/check.js",
+    "test": "node tests/integration.js && node tests/v7.js && node tests/client.mjs",
+    "soak": "node --expose-gc tests/scene.mjs ./soak.mjs",
+    "verify": "npm run check && npm test && npm run soak && node tests/probe.mjs && node tests/scene.mjs ./lod.mjs && node tests/assets.mjs && node tests/scene.mjs ./vegetation.mjs"
+  },
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-cache": "^5.1.2",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "uuid": "^14.0.1"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

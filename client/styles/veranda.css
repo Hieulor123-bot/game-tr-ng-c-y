@@ -1,0 +1,244 @@
+#loadingScreen,.bloomAuthOverlay{background:linear-gradient(120deg,#032f28b8,#173c2860),url('/assets/veranda.png') center/cover;transition:opacity .21s;overflow:auto;display:flex;align-items:safe center;justify-content:center}
+.loadingVersion{display:none}
+.loadingCard,.bloomAuthCard{background:var(--milk);border:2px solid #fff5bc;border-radius:28px;box-shadow:0 8px 0 #11392f66,0 25px 60px #09291b66;margin:auto;max-width:100%}
+.loadingLogo,.bloomAuthMark{background:var(--pine);color:var(--lime);border-radius:50% 50% 42% 42%;border:3px solid var(--gold);animation:panelIn .22s}
+.bloomAuthMark svg{width:34px;height:34px}
+.bloomAuthMark:empty:before{content:"✿";color:var(--gold)}
+.loadingCard h1,.bloomAuthTitle{font-family:Georgia,serif;font-weight:bold;color:var(--pine)}
+.bloomAuthPrimary,#loadingRetry{background:var(--pine)}
+#loadingFill{width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#32845b,#b2d958);transition:transform .19s}
+#game3d *,body .toast,.bloomAuthCard{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#game3d .panel{padding:var(--t) var(--r) var(--pad) var(--l);background:#07291e4a}
+.panelBackdrop{background:#06231d75}
+.panelBox{width:min(940px,100%);max-height:100%;background:#faf4df;border:2px solid #fff2c0;border-radius:25px;box-shadow:0 6px 0 #85562e,0 28px 80px #04241870}
+#panelContent{--p:22px;padding:var(--p);max-height:min(82vh,820px);touch-action:pan-y;color:var(--pine);overflow-wrap:anywhere}
+#panelContent>*{min-width:0}
+.panelTitle,.orchard header{background:linear-gradient(105deg,#103e33,#25674b);margin:calc(-1 * var(--p)) calc(-1 * var(--p)) 16px;padding:18px 72px 18px var(--p);color:var(--milk);flex-wrap:wrap;gap:10px;position:sticky;top:calc(-1 * var(--p));z-index:3}
+.panelTitle h2,.orchard h2{font-size:25px;color:var(--milk);line-height:1.2}
+.panelTitle small{color:var(--gold)}
+.panelTitleIcon,.walletChips span{background:#092f28;color:#ffda79;border:var(--rim)}
+.panelBox .close{z-index:10;top:15px;right:15px;background:#0c3029;color:white;border:var(--rim);width:44px;height:44px;display:grid;place-items:center}
+.orchard{padding:0}
+#panelContent .orchard header{padding-right:65px;border-radius:0;position:static;margin-bottom:5px}
+#panelContent .orchard section,.taskItem,.settingsRow,.shopCard,.trimGrid article{background:#fffdf3;border:1px solid #e1d8bb;box-shadow:0 3px #e6dcc2}
+#panelContent .orchard button,.shopCardFooter button,.taskItem button,.trimGrid button,#savePerf{background:#186245;color:white;border:none;font-size:13px;min-height:42px;padding:8px 13px;border-radius:12px;font-weight:750}
+#panelContent button:disabled{background:#e1e7d9;color:#475d51;opacity:1;box-shadow:none}
+#savePerf{margin-top:8px}
+.shopGrid,.trimGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.shopCard{grid-template-columns:1fr;gap:8px;padding:12px;align-content:start}
+.shopCard:before{display:none}
+.shopIcon{width:100%;height:98px;background:radial-gradient(ellipse at bottom,var(--seed-accent),#f8f1d8);border:0}
+.shopCard .cropPortrait{width:100px;height:100px}
+.shopIcon .uiIcon{width:55px;height:55px;color:#458238}
+.shopCardTitleRow{justify-content:space-between;flex-wrap:wrap}
+.shopCardBody h3{font-size:17px}
+.shopCardBody small,.shopCardBody p,.shopCardBody .shopChance{display:block;line-height:1.45;font-size:12px;color:#466451}
+.shopCardFooter{margin-top:auto;align-self:end;flex-wrap:wrap}
+.shopCardFooter strong{color:#815019}
+.shopCardFooter svg{width:19px;height:19px}
+.shopCardFooter button:not(:disabled),#panelContent .orchard header button,.trimGrid button:not(:disabled){background:linear-gradient(#ffde89,#ffc24f);color:#493304;box-shadow:0 2px #c98927}
+.trimGrid article{text-align:center;border-radius:18px;padding:15px;display:grid;gap:12px;align-items:center}
+.sampleBed{background:repeating-linear-gradient(90deg,#8a532e 0 15%,#713c26 15% 18%);border:10px solid var(--trim);border-radius:14px;transform:perspective(230px) rotateX(32deg);box-shadow:0 7px #593c24;height:90px;position:relative}
+.sampleBed:after{position:absolute;inset:-26px 6px 0;content:'';background:url('/assets/foliage.png') 57.14% 100%/800% 400%;width:90px;margin:auto}
+.inventoryCapacity{display:flex;gap:12px;flex-wrap:wrap}
+.inventoryCapacity div{display:flex;gap:6px;align-items:center}
+.inventoryCapacity span,.panelNote,.trimGrid small{font-size:13px;color:#52664f}
+.panelNote{margin-top:7px}
+.inventoryGrid40{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.inventorySlot{position:relative;min-height:88px;padding:4px;border-radius:14px;border:1px solid #ded5b5;background:#fffdf3;display:grid;justify-items:center;align-content:center;font-size:13px}
+.inventorySlot small{font-size:11px;text-align:center}
+.inventorySlot.isEmpty{background:#eee7cf;color:#817957;border-style:dashed}
+.slotNumber{position:absolute;left:6px;top:4px;font-size:10px}
+.slotIcon{width:50px;height:50px;display:grid;place-items:center}
+.slotIcon svg{width:30px;height:30px;color:#3e8b52}
+.cropPortrait{min-width:0;min-height:0}
+.taskItem progress{accent-color:#39975e;width:min(35vw,260px);height:10px}
+.taskItem p{color:#96600c;font-size:13px}
+.taskItem>div,.settingsInfo{min-width:0}
+.settingsRow select{max-width:100%;font-size:14px}
+.settingsRow p{font-size:13px}
+.toastStack{top:calc(var(--t) + 90px);right:var(--r);max-width:calc(100% - var(--l) - var(--r))}
+.toast{background:#103f33;color:var(--milk);transition:transform .2s,opacity .2s}
+.toast.success{background:#114831;border-color:#ffcc60}
+.toast.success .toastIcon{background:var(--gold);color:#19362b;animation:pop83 .22s}
+.toast.error{background:#8a332b}
+.toastRepeat{color:var(--gold)}
+.panel-open .toastStack{top:auto;bottom:var(--pad)}
+:root{--safe-top:max(env(safe-area-inset-top,0px),var(--tgT,0px));--safe-bottom:max(env(safe-area-inset-bottom,0px),var(--tgB,0px));--safe-left:max(env(safe-area-inset-left,0px),var(--tgL,0px));--safe-right:max(env(safe-area-inset-right,0px),var(--tgR,0px))}
+#game3d .panel,.bloomAuthOverlay{touch-action:pan-y}
+body{touch-action:manipulation}
+.panel-open #game3d{touch-action:pan-y}
+.bloomAuthInput,.findBar input{user-select:text;-webkit-user-select:text}
+.panelBox,#panelContent{min-width:0;max-width:100%}
+#panelContent{max-height:min(820px,100dvh - var(--t) - var(--pad) - 8px)}
+#panelContent :is(input,select){max-width:100%}
+#panelContent .settingsRow{gap:12px}
+#panelContent .settingsInfo{flex:1}
+#panelContent .taskItem{gap:10px;flex-wrap:wrap}
+#panelContent .shopCardBody{min-width:0}
+#panelContent .shopCardBody small{color:#395346}
+.shopRefreshBar{display:flex;flex-wrap:wrap;gap:10px}
+.shopRefreshBar small{flex:1 1 180px}
+#game3d .hotbarSlot svg{max-width:100%}
+.statChip strong{display:block;max-width:11em;overflow-wrap:anywhere}
+@media(min-width:2200px) and (min-height:1200px){
+ #game3d>:is(nav,.xpHud,.statHud,#worldClock,.hint,.actionControls),.toastStack,.plantInfo{zoom:1.35}
+ .panelBox{zoom:1.35}#panelContent{max-height:min(820px,65vh)}
+ .loadingCard,.bloomAuthCard{zoom:1.35}
+}
+@media(min-width:3300px) and (min-height:1700px){
+ #game3d>:is(nav,.xpHud,.statHud,#worldClock,.hint,.actionControls),.toastStack,.plantInfo,.loadingCard,.bloomAuthCard,.panelBox{zoom:1.8}
+ #panelContent{max-height:min(930px,50vh)}
+}
+@media(max-width:1040px),(max-height:610px){
+ :root{--edge:10px}
+ .topHud button{padding:0 9px;font-size:12px}
+ .topHud{gap:0}
+ .xpHeader{min-width:108px;font-size:11px}
+ .xpHud{grid-template-columns:34px auto;padding:5px 9px;column-gap:6px}
+ .medal{font-size:14px}.medal svg{height:9px}
+ .statHud{grid-template-columns:repeat(2,minmax(77px,auto));right:calc(var(--r) + 48px);gap:4px}
+ .statChip{font-size:12px;padding:5px 7px;gap:4px}
+ .statIcon svg{width:16px;height:16px}
+ .settingsHud button{width:42px;height:42px}
+ #worldClock{top:calc(var(--t) + 51px)}
+ .utilityHud,.leftMenu{top:calc(var(--t) + 87px);gap:6px}
+ .utilityHud button,.leftMenu button{width:60px;min-height:52px;padding:4px 0;font-size:12px;border-radius:15px}
+ html.game-controls #joystickZone{width:126px;height:126px}
+ .hint{display:none}
+ .shopGrid,.trimGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .inventoryGrid40{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .hotbarSlot{width:clamp(40px,5vw,51px)}
+ #game3d .actionControls{right:var(--r);bottom:var(--pad)}
+}
+@media(max-width:910px),(max-height:510px){
+ .topHud button{width:44px;min-height:42px}
+ .topHud .navLabel{display:none}
+ .topHud{padding:3px}
+ .movementActionRow{gap:5px}
+ #game3d .movementActionRow button{width:54px;height:54px}
+ #game3d .movementActionRow span:first-child{font-size:22px}
+ #game3d .movementActionRow span:last-child{font-size:9px}
+ #game3d .panelBox{border-radius:19px}
+ #panelContent{--p:14px}
+ .panelTitle h2{font-size:20px}
+ .panelTitleIcon{width:38px;height:38px}
+ .panelTitleMain{gap:9px}
+ .panelTitle{padding-block:12px;padding-right:59px}
+ .panelBox .close{top:9px;right:9px}
+ .settingsRow,.taskItem{padding:12px}
+ .toastStack{top:calc(var(--t) + 68px)}
+ .toast{max-width:min(340px,80vw);font-size:13px;padding:9px}
+}
+@media(max-width:720px) and (orientation:portrait){
+ .statHud{top:calc(var(--t) + 55px);left:var(--l);right:var(--r);grid-template-columns:repeat(4,minmax(0,1fr))}
+ .statChip{font-size:clamp(10px,3vw,13px);padding:5px 6px;gap:2px}
+ .statChip strong{max-width:100%}
+ #worldClock{display:none}
+ .xpHud{grid-template-columns:32px auto;padding:5px 7px;column-gap:4px}
+ .xpHeader{min-width:0;font-size:10px}
+ .topHud{right:calc(var(--r) + 46px);left:auto;transform:none;padding:1px}
+ .utilityHud,.leftMenu{top:calc(var(--t) + 146px)}
+ .utilityHud button,.leftMenu button{width:48px;min-height:45px}
+ .utilityHud small,.leftMenu small{display:none}
+ .plantInfo{top:calc(var(--t) + 101px)!important;width:calc(100vw - 130px)!important;font-size:11px!important;padding:6px!important}
+ #game3d .actionControls,html.game-controls #joystickZone{bottom:calc(var(--pad) + 72px)}
+ #game3d .actionControls{gap:4px}
+ .itemHotbar,html.game-controls #itemHotbar{gap:3px;padding:5px;max-width:calc(100% - var(--l) - var(--r))}
+ .hotbarSlot{width:clamp(42px,10.2vw,55px);border-radius:11px}
+ .toastStack{top:auto;bottom:calc(var(--pad) + 200px)}
+}
+@media(max-width:365px){
+ .topHud button{width:38px}.xpHeader{max-width:88px}
+ .statChip{padding:4px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ :root{--edge:6px}
+ #worldClock,.utilityHud small,.leftMenu small{display:none}
+ .utilityHud,.leftMenu{top:calc(var(--t) + 66px);gap:4px}
+ .utilityHud button,.leftMenu button{width:42px;min-height:40px;border-radius:13px}
+ #game3d .itemHotbar{max-width:calc(100% - 262px - var(--l) - var(--r));padding:5px;gap:4px}
+ .hotbarSlot{width:42px;border-radius:12px}
+ html.game-controls #joystickZone{width:115px;height:108px}
+ .plantInfo{top:calc(var(--t) + 56px)!important;font-size:11px!important;padding:4px 10px!important}
+ .panelTitle{position:static}
+ .loadingCard,.bloomAuthCard{padding:14px}
+ .loadingLogo{width:50px;height:50px}
+ .loadingCard h1{font-size:26px}
+ .bloomAuthMark{display:none}
+ #panelContent .orchard header{padding-block:10px}
+}
+@media(max-width:740px){
+ .inventoryGrid40{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .shopCard{padding:10px}
+ .panelTitle{position:static}
+ .shopCardFooter button{width:100%}
+ .shopRefreshBar>small{text-align:left}
+ .inventoryCapacity{gap:6px;font-size:13px}
+ .inventorySlot{padding:4px 1px}
+ .shopGrid,.trimGrid{gap:8px}
+ .shopCardBody h3{font-size:15px}
+ .trimGrid article{padding:10px}
+ .shopCard .shopIcon{height:78px}
+ .shopCard .cropPortrait{width:78px;height:78px}
+ .trimGrid button{padding-inline:6px}
+ .shopCardTitleRow{align-items:start}
+ .settingsList,.settingsRow,.gearCard,.financeCard{min-width:0}
+ .walletCards,.gearGrid{grid-template-columns:1fr}
+ #panelContent .settingsRow{flex-wrap:wrap}
+ .settingsInfo{width:100%}
+ .taskItem progress{width:100px}
+ .fieldList span{max-width:100%}
+ .findBar input,.bloomAuthInput{font-size:16px}
+}
+@media(max-width:600px) and (orientation:landscape){
+ .xpHud{grid-template-columns:1fr}.medal{display:none}
+ .xpHeader{font-size:10px}.xpBar{height:6px}
+ .statHud{grid-template-columns:repeat(2,66px)}
+ .statChip{font-size:10px;padding:4px}
+ .topHud button{width:39px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+.walletIcon,.priceIcon{width:1.12em;height:1.12em;vertical-align:middle}
+.walletCards strong{display:flex;align-items:center;gap:6px}
+.walletCards{grid-template-columns:repeat(4,minmax(0,1fr))}
+#game3d .panelBox .close{background:#0c392e}
+.bloomAuthOverlay [hidden],.bloomAuthOverlay[hidden]{display:none!important}
+#panelContent .panelTitle{position:sticky;top:calc(-1 * var(--p));z-index:4}
+@media(max-width:740px){
+ .walletCards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .walletCards div{padding:12px}
+ .panelTitle .walletChips{flex-wrap:wrap}
+ .acodeAction{max-width:100%;flex-wrap:wrap}
+}
+@media(max-width:720px) and (orientation:portrait),(max-width:680px) and (orientation:landscape){
+ #itemHotbar .empty{display:none}
+ #game3d #itemHotbar{width:max-content;max-width:calc(100% - var(--l) - var(--r));padding:6px;gap:6px}
+ #itemHotbar .hotbarSlot{width:46px}
+ #itemHotbar .toolSlot{position:sticky;right:0;background:#28624c;z-index:4;box-shadow:-4px 0 #103f33}
+ #itemHotbar .toolSlot.selected{color:var(--gold)}
+}
+@media(max-width:680px) and (orientation:landscape){
+ #game3d #itemHotbar{max-width:calc(100% - 252px - var(--l) - var(--r))}
+}
+@media(max-height:460px) and (orientation:landscape){
+ .panelTitle .panelTitleIcon,.panelTitleMain small{display:none}
+ #panelContent .panelTitle{min-height:55px;padding-block:7px}
+ #game3d .panelBox .close{top:5px}
+}
+.sampleBed{max-width:210px;width:88%;justify-self:center;transform:perspective(520px) rotateX(29deg)}
+.sampleBed:after{width:min(90px,92%);inset:-20px 0 0}
+@media(min-width:750px) and (max-width:1040px){.trimGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#panelContent .shopCard.isUnavailable{opacity:1;filter:none}
+#panelContent .shopCard.isUnavailable .shopIcon{opacity:.72}
+#panelContent .settingsRow select{min-height:42px}
+#panelContent input[type=checkbox]:not(#environmentEffectsToggle){width:26px;height:26px}
+#panelContent .historyItem{flex-wrap:wrap;gap:10px}
+.gameConfirmOverlay{grid-template-columns:minmax(0,1fr);overflow:auto;padding:34px 14px 12px;touch-action:pan-y}
+.gameConfirmCard{width:min(420px,100%);padding:18px}
+.gameConfirmCard .gameConfirmNpc{margin-top:-44px}
+.gameConfirmActions button{padding:5px}
+@media(max-height:420px){.gameConfirmCard .gameConfirmNpc{display:none}.gameConfirmOverlay{padding:8px}.gameConfirmCard{padding:10px}.gameConfirmActions{margin-top:8px}}
+@media(max-width:480px){.bloomAuthCard{padding:20px 16px}}

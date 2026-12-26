@@ -1,0 +1,10 @@
+.env
+local/
+server/data/*
+!server/data/db.example.json
+*.bak
+*.tmp
+*.daily/
+node_modules/
+runtime/
+node.exe

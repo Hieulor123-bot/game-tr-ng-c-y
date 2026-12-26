@@ -1,0 +1,269 @@
+{
+  "checks": [
+    {
+      "view": [
+        320,
+        640
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        320,
+        640
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        320,
+        640
+      ],
+      "screen": "Settings",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Decor",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Confirm",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Purchase",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Bag",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Wallet",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Settings",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Orchard",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Tasks",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "Gear",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "History",
+      "overflow": []
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "screen": "VIP",
+      "overflow": []
+    },
+    {
+      "view": [
+        844,
+        390
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        844,
+        390
+      ],
+      "screen": "Decor",
+      "overflow": []
+    },
+    {
+      "view": [
+        844,
+        390
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        844,
+        390
+      ],
+      "screen": "Settings",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Decor",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Bag",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Tasks",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Orchard",
+      "overflow": []
+    },
+    {
+      "view": [
+        1920,
+        1080
+      ],
+      "screen": "Settings",
+      "overflow": []
+    },
+    {
+      "view": [
+        2560,
+        1440
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        2560,
+        1440
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        3840,
+        2160
+      ],
+      "screen": "HUD",
+      "overflow": []
+    },
+    {
+      "view": [
+        3840,
+        2160
+      ],
+      "screen": "Seeds",
+      "overflow": []
+    },
+    {
+      "view": [
+        3840,
+        2160
+      ],
+      "screen": "Settings",
+      "overflow": []
+    }
+  ],
+  "events": [
+    "INSET 44px",
+    "HAPTIC jump",
+    "HAPTIC run",
+    "TOUCH [\"translate(25px, -26px)\",true,true]",
+    "SLOT [true,true]",
+    "PURCHASE 220 Đang dùng",
+    "FILTER 1"
+  ]
+}

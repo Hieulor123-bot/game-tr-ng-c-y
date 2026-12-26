@@ -1,0 +1,16 @@
+{
+  "loadMs": 143.868004,
+  "instances": 6113,
+  "visibleMeshEstimate": 313,
+  "cpuMeanMs": 0.20471634499999983,
+  "cpuP95Ms": 0.32282199999997374,
+  "rss": 76120064,
+  "heap": 15762528,
+  "frames": 1200
+}
+PASS 32000 scene updates, 3200 planted/cleared, no retained crop registrations. Heap samples [
+  13788416, 13939088,
+  14072840, 14195712,
+  14183480, 14023648,
+  14022736, 14075448
+]

@@ -1,0 +1,75 @@
+:root{
+ --pine:#103f33;--deep:#0b3029;--lime:#b9e866;--gold:#ffcd66;--milk:#fff8e2;
+ --rim:1px solid #fff4b958;--lift:inset 0 1px #ffffff24,0 3px 0 #092c24a8,0 6px 15px #09291830;
+ --edge:18px;--t:calc(var(--safe-top) + var(--edge));--l:calc(var(--safe-left) + var(--edge));--r:calc(var(--safe-right) + var(--edge));
+ --dock:linear-gradient(160deg,#225243fa,#0b332cf7);--pad:calc(var(--safe-bottom) + var(--edge))
+}
+body{font-family:"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button{touch-action:manipulation;cursor:pointer;transition:transform .15s ease,opacity .16s}
+button:active:not(:disabled){transform:scale(.95)}
+button:disabled{cursor:default}
+#game3d>nav,.statHud,.xpHud,#worldClock,.hint{position:absolute;z-index:90}
+#game3d>nav:not(.itemHotbar) button{font-weight:740;display:flex;align-items:center;justify-content:center;gap:5px}
+#game3d>nav:not(.itemHotbar) svg{width:24px;height:24px;stroke-width:1.85}
+.topHud,.xpHud,.itemHotbar,.statChip,#worldClock,.utilityHud button,.settingsHud button,.leftMenu button{
+ color:var(--milk);background:var(--dock);border:var(--rim);box-shadow:var(--lift);border-radius:18px
+}
+.topHud,.xpHud,.settingsHud,.statHud{top:var(--t)}
+.xpHud{left:var(--l);display:grid;grid-template-columns:44px auto;align-items:center;column-gap:10px;padding:6px 16px 7px 7px;pointer-events:none}
+.medal{grid-row:span 2;display:grid;justify-items:center;place-content:center;background:linear-gradient(#ffe8a1,#ffbd45);color:#623700;border:2px solid #fff2b4;border-radius:50%;aspect-ratio:1;width:100%;font-size:17px;font-weight:900;line-height:1}
+.medal svg{fill:#945c10;width:13px;height:13px}
+.xpHeader{font-size:13px;font-weight:750;min-width:138px}
+.xpBar{height:8px;background:#092c23;border-radius:7px;overflow:hidden;box-shadow:0 1px #ffffff33}
+#xpFill{height:100%;background:linear-gradient(90deg,#68ba57,#d1fa72);transform-origin:left;transition:transform .23s}
+#worldClock{top:calc(var(--t) + 66px);left:var(--l);padding:6px 12px;font-size:12px;font-weight:700;display:flex;gap:6px;pointer-events:none}
+#worldClock:has(.worldClockLabel:empty){display:none}
+.topHud,.itemHotbar,.hint{left:50%;transform:translateX(-50%);display:flex}
+.topHud{padding:5px;gap:3px}
+.topHud button{background:none;color:var(--milk);border:none;min-height:44px;padding:0 14px;border-radius:13px;font-size:14px}
+.topHud svg{color:var(--lime)}
+.topHud button.isActive,.utilityHud button.isActive,.leftMenu button.isActive{color:var(--deep);background:linear-gradient(#ffe2a0,var(--gold));box-shadow:inset 0 1px #fff3c7}
+.topHud .isActive svg{color:inherit}
+.settingsHud{right:var(--r)}
+.settingsHud button{width:46px;height:46px;border-radius:50%}
+.statHud{right:calc(var(--r) + 56px);display:grid;grid-template-columns:repeat(2,minmax(100px,auto));gap:6px;pointer-events:none}
+.statChip{padding:6px 11px;display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:14px}
+.statChip small{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.statIcon{color:#ffdb68}
+.statGems .statIcon{color:#80e4ff}
+.statVnd .statIcon{color:#b6ed89}
+.statEnergy .statIcon{color:#ffac5a}
+.statIcon svg{fill:currentColor;stroke:#68421f;width:19px;height:19px}
+.statGems svg{stroke:#277191}
+.statVnd svg{stroke:#42824e}
+.statPulse{animation:pop83 .22s}
+@keyframes pop83{45%{transform:scale(1.06)}}
+.utilityHud,.leftMenu{display:flex;flex-direction:column;gap:10px;top:calc(var(--t) + 113px)}
+.utilityHud{right:var(--r)}.leftMenu{left:var(--l)}
+.utilityHud button,.leftMenu button{flex-direction:column;width:72px;min-height:62px;border-radius:18px;padding:7px 2px;font-size:13px}
+.utilityHud svg,.leftMenu svg{color:#ffe295}
+.utilityHud button:nth-child(2) svg,.leftMenu button:first-child svg{color:var(--lime)}
+@media(hover:hover){#game3d nav button:hover:not(:disabled){transform:translateY(-2px);box-shadow:inset 0 0 0 2px var(--gold)}}
+.itemHotbar,html.game-controls #itemHotbar{bottom:var(--pad);padding:7px;gap:5px;border-radius:21px;max-width:calc(100% - 2 * var(--edge));overflow:auto;scrollbar-width:none;touch-action:pan-x}
+.hotbarSlot{position:relative;display:grid;place-items:center;flex:none;width:clamp(48px,4.55vw,72px);aspect-ratio:1;background:#396557;border-radius:14px;border:1px solid #ffffff40;color:var(--milk);box-shadow:inset 0 2px 3px #132b2345}
+.hotbarSlot.seedSlot{background:linear-gradient(#fffbe7,#f3e4bf);color:var(--deep)}
+.hotbarSlot.selected{outline:3px solid var(--gold);background:#ffe192;color:#533400;transform:translateY(-2px)}
+.hotbarSlot.empty{background:#153e34;color:#d3e5cc9e;border:1px dashed #ffffff38}
+.slotKey,.itemCount{position:absolute;font-size:11px;font-weight:800;z-index:2}
+.slotKey{left:5px;top:2px}
+.itemCount{right:2px;bottom:1px;border-radius:9px;background:var(--pine);padding:1px 5px;color:white}
+.seedItemName,.itemName{display:none}
+.seedItemImage{width:90%;height:90%;display:grid;place-items:center;color:#438743}
+.seedItemImage svg,.itemIcon svg{width:30px;height:30px}
+.hint{bottom:calc(var(--pad) + clamp(48px,4.55vw,72px) + 24px);padding:5px 12px;background:#082e26bf;border-radius:14px;font:600 12px system-ui;color:white;white-space:pre;pointer-events:none}
+#rotateOverlay{position:fixed;top:calc(var(--t) + 96px);left:var(--l);z-index:91}
+.rotateContent,.panel-open #rotateOverlay{display:none}
+.rotateMiniBtn{background:var(--deep);color:var(--milk);border:var(--rim);border-radius:50%;font-size:24px;width:42px;height:42px}
+html.game-controls #joystickZone{width:154px;height:154px;bottom:var(--pad);left:var(--l)}
+.nativeJoystickBase{background:#103f339e;border-color:#fff5ca}.nativeJoystickKnob{background:#f6edc3}
+#game3d :is(.jumpBtn,.runBtn){background:#103f33dc;border:var(--rim);box-shadow:var(--lift);opacity:1;color:#fff3cf}
+#game3d .runBtn.isActive{background:var(--gold);color:var(--deep)}
+#game3d #interactBtn:not(.interactionAvailable){display:none!important}
+#game3d #interactBtn.interactionAvailable{display:flex!important;align-items:center;justify-content:center;gap:6px;min-width:82px;width:auto;padding:9px 12px;height:auto;min-height:44px;border:2px solid #fff2bb;border-radius:14px;background:var(--gold);color:#203828;box-shadow:var(--lift);animation:none}
+.contextKey{background:var(--pine);color:white;padding:3px 6px;border-radius:6px}
+.plantInfo{top:calc(var(--t) + 72px)!important;z-index:85!important;box-shadow:var(--lift);border-radius:16px!important}
+.panel-open #game3d>:is(nav,.statHud,.xpHud,.hint,.actionControls,#joystickZone,#worldClock){visibility:hidden}
